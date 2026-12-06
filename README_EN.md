@@ -123,7 +123,7 @@ You can send either language. If you send the English one, still keep the starte
 
 | Platform | Recommended method | Permanent setup? | Notes |
 | --- | --- | --- | --- |
-| [ChatGPT](#chatgpt) | Upload the file in a chat. For a permanent setup, use a Project, or a custom GPT where your workspace still allows one | Yes. A Project. A custom GPT depends on the account | [Install kit](dist/faze600-chatgpt.zip). The instruction box gets the short text only |
+| [ChatGPT](#chatgpt) | Upload the file in a chat. To keep it, put it in a Project | Yes, with a Project | [Install kit](dist/faze600-chatgpt.zip). Custom GPTs are scheduled to retire on 2026-12-11 |
 | [Gemini](#gemini) | On a personal account, upload it as a Skill | Yes. Skills. Some accounts still have Gems | From November 2026, Gems on personal accounts are moving to Skills |
 | [Claude](#claude) | Upload into project knowledge. On a computer you can also upload a skill zip | Yes. A Project or Skills | The folder inside the skill zip must be named `faze600` |
 | [Grok](#grok) | On grok.com, upload with "+". For a permanent setup, put it in a Project | Yes, if your account shows Projects | Use grok.com. If there is no Project control, upload each time |
@@ -426,20 +426,18 @@ Site: [chatgpt.com](https://chatgpt.com). Official project help: [Projects in Ch
 
 The official flow is: in the sidebar, hover Projects and click "+" for a new project; upload files onto the project; open instructions from the upper-right "•••" menu, then Project settings, then Instructions. On a phone, you may start from the plus button.
 
-1. In the sidebar, find **Projects**. If that word is missing, this version or plan does not offer it yet. Use a custom GPT below, or keep uploading once per chat.
+1. In the sidebar, find **Projects**. If that word is missing, keep uploading once per chat. A custom GPT is not the lasting substitute. See the next section.
 2. Create a project named `极简人生法则600`.
 3. Open the project, open the more-options control (often "•••") in the upper right, and find **Instructions** in project settings. Some versions put the instruction field on the project page itself.
 4. Paste the [short standing instruction](#starter) and save. That box is for the short text. Leave the full file to the upload.
 5. Upload `SKILL.md` (or `SKILL.txt`) on the project. OpenAI's help says a free account can hold about 5 files per project. You need 1.
 6. From then on, start new chats inside this project. A normal chat outside it cannot see the file.
 
-### ChatGPT: a custom GPT (permanent)
+### ChatGPT: a custom GPT (retiring)
 
-Ready-made kit: [dist/faze600-chatgpt.zip](dist/faze600-chatgpt.zip). It has the name, description, four conversation starters, Instructions (2,636 characters), and `faze600-SKILL.md` for Knowledge. The click path is in `安装说明.md` inside the zip.
+OpenAI's [retirement FAQ](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq) schedules custom GPTs to stop on **11 December 2026**. Some FedRAMP and workspace accounts are deferred to 28 February 2027. Follow the notice on the account. The setup that remains is a Project, or uploading the file in each chat.
 
-OpenAI's help names the entry **Explore GPTs** in the sidebar, or [chatgpt.com/gpts](https://chatgpt.com/gpts), then **Create**. Use the Configuration view. The fields are Name, Description, Conversation starters, Instructions, and Knowledge.
-
-That same help page says personal accounts, including Free, Go, Plus, and Pro, cannot create a new GPT. A work or school workspace depends on the admin. If you do not see Create, use a Project or a one-off upload. Paying for Plus does not, by that page, unlock creation.
+The kit is still here: [dist/faze600-chatgpt.zip](dist/faze600-chatgpt.zip). It has the name, description, four conversation starters, Instructions, and `faze600-SKILL.md` for Knowledge. Build one only if the workspace still shows **Create**. The help page names the entry **Explore GPTs**, or [chatgpt.com/gpts](https://chatgpt.com/gpts). Personal accounts, including Plus and Pro, cannot create a new GPT according to [Creating and editing GPTs](https://help.openai.com/en/articles/8554397-creating-and-editing-gpts). The clicks are in `安装说明.md` inside the zip.
 
 When sharing is available, the documented levels include **Invite-only** (on a personal account, that is only you) and **Anyone with the link**. Turn **Web search** off. **Code Interpreter & Data Analysis** is optional.
 

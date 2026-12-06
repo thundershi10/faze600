@@ -111,7 +111,7 @@ ChatGPT、Gemini、Claude、Grok 四家的逐步点击在下面。其他中文�
 
 | 平台 | 建议做法 | 能长期保存吗 | 说明 |
 | --- | --- | --- | --- |
-| [ChatGPT](#chatgpt) | 对话里上传文件。要长期就用项目，或工作区里的自定义 GPT | 能。项目；自定义 GPT 看账号 | [安装包](dist/faze600-chatgpt.zip)。指令框只贴短指令 |
+| [ChatGPT](#chatgpt) | 对话里上传文件。要长期留下来，放进项目 | 能，用项目 | [安装包](dist/faze600-chatgpt.zip)。自定义 GPT 预定 2026-12-11 停用 |
 | [Gemini](#gemini) | 个人账号优先上传为 Skill | 能。Skills；部分账号仍是 Gems | 2026 年 11 月起个人账号的 Gems 在改成 Skills |
 | [Claude](#claude) | 项目知识库上传；电脑上也可上传技能 zip | 能。项目或 Skills | 技能 zip 里文件夹名必须是 `faze600` |
 | [Grok](#grok) | 在 grok.com 用「＋」上传。要长期就放进 Project | 能，如果你的账号看得到 Projects | 用 grok.com。没有项目就每次上传 |
@@ -380,20 +380,18 @@ faze600 是一份 AI 技能说明书。技能（skill）就是一个名为 `SKIL
 
 官方步骤是：侧边栏的 Projects 上悬停，点「＋」新建；文件上传到项目里；指令在项目右上角「•••」→ Project settings 的 Instructions 里。手机上可能是先点加号。
 
-1. 侧边栏找到 **Projects**（项目）。看不到这个词，说明你的版本或套餐还没这个入口。改用下面的自定义 GPT，或继续用一次性上传。
+1. 侧边栏找到 **Projects**（项目）。看不到这个词，就用上面的一次性上传。自定义 GPT 不是替代的长期方案，见下一节。
 2. 新建项目，名称填 `极简人生法则600`。
 3. 打开项目，点右上角更多选项（常见是「•••」），进入项目设置里的 **Instructions**。有的版本把指令直接放在项目页上。
 4. 粘贴 [长期短指令](#starter)，保存。这个框放不下全文，也不要尝试贴全文。
 5. 在项目里上传 `SKILL.md`（或 `SKILL.txt`）。OpenAI 的说明里，免费账号每个项目大约可以放 5 个文件，这里用 1 个就够。
 6. 以后从这个项目里点新对话。项目外面的普通对话看不到这份文件。
 
-### ChatGPT：自定义 GPT（长期）
+### ChatGPT：自定义 GPT（即将停用）
 
-现成的安装包：[dist/faze600-chatgpt.zip](dist/faze600-chatgpt.zip)。里面有名称、简介、四句开场、一段 2636 个字符的 Instructions，以及要上传的 `faze600-SKILL.md`。逐步点击写在压缩包里的 `安装说明.md`。
+OpenAI 的 [退休说明](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq) 把自定义 GPT 定在 **2026 年 12 月 11 日**停用。部分 FedRAMP 和工作区延期到 2027 年 2 月 28 日，以账号里的通知为准。能留下来的是上面的项目，或每次上传文件。
 
-OpenAI 帮助文档写的入口是侧边栏 **Explore GPTs**，或打开 [chatgpt.com/gpts](https://chatgpt.com/gpts)，然后 **Create**。配置页用 Configuration view，字段是 Name、Description、Conversation starters、Instructions、Knowledge。
-
-同一份帮助还写明：个人账号，包括 Free、Go、Plus 和 Pro，目前不能新建 GPT。公司或学校的工作区要看管理员是否开放。看不到 Create，就用上面的项目或一次性上传，不必为了这个按钮升级。
+安装包仍在：[dist/faze600-chatgpt.zip](dist/faze600-chatgpt.zip)。里面有名称、简介、四句开场、Instructions，以及要上传的 `faze600-SKILL.md`。只在工作区还看得到 **Create** 时才值得建。入口是侧边栏 **Explore GPTs**，或 [chatgpt.com/gpts](https://chatgpt.com/gpts)。个人账号，包括 Plus 和 Pro，按 [创建说明](https://help.openai.com/en/articles/8554397-creating-and-editing-gpts) 目前不能新建。逐步点击在压缩包的 `安装说明.md`。
 
 分享时文档里的级别包括 **Invite-only**（个人账号上就是只有你）和 **Anyone with the link**（拿到链接的人）。能力开关里，**Web search** 建议关掉，**Code Interpreter & Data Analysis** 可选。
 

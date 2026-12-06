@@ -32,5 +32,5 @@
 
 ## 2.0.1 — 2026-12-06
 
-- 增加 ChatGPT 安装包 [dist/faze600-chatgpt.zip](../dist/faze600-chatgpt.zip)：自定义 GPT 的名称、说明、开场白，以及要放进知识库的完整技能文件。
+- 增加 ChatGPT 安装包 [dist/faze600-chatgpt.zip](../dist/faze600-chatgpt.zip)。能留下来的是项目或每次上传。自定义 GPT 按 OpenAI 说明预定 2026-12-11 停用，安装包里仍附有配置，但不当成长期方案。安全或哀伤时，Instructions 不再要求以当头棒喝开头。
 - 增加豆包安装包 [dist/faze600-doubao.zip](../dist/faze600-doubao.zip)：智能体设定，外加 `.md` 和 `.txt` 两份技能文件。DeepSeek、Kimi、通义千问、元宝可以沿用其中「在对话里上传文件」的做法。
