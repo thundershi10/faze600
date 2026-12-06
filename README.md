@@ -389,7 +389,7 @@ faze600 是一份 AI 技能说明书。技能（skill）就是一个名为 `SKIL
 2. 侧边栏点 **Customize**（自定义）。看不到就先点 **More**（更多）。
 3. 点 **Skills**。
 4. 点 **Create**，再点 **Upload**。
-5. 直接选择 `SKILL.md`。也可以选择名为 `faze600`、里面直接放着 `SKILL.md` 的文件夹，或这样打包的 zip。不要上传整个仓库的 zip，那一包的最外层是 README。
+5. 优先直接选择 `SKILL.md`。也可以选择那个文件夹本身（文件夹里面第一层就是 `SKILL.md`）。如果页面只接受 zip，用 [Gemini 专用压缩包](#advanced)：最外层必须直接是 `SKILL.md`。Claude 那种先套一层 `faze600/` 的压缩包，Gemini 会当成文件埋得太深而拒绝。不要上传整个仓库的 zip，那一包的最外层是 README。
 6. 看一眼名称是 `faze600`。需要的话，把 [长期短指令](#starter) 补进说明。
 7. 点 **Create**。
 8. 以后在对话里输入 `/faze600`。官方说明这个斜杠以后可能改成 `@`。也可以直接描述你的困境。
@@ -438,7 +438,7 @@ faze600 是一份 AI 技能说明书。技能（skill）就是一个名为 `SKIL
 5. 在技能列表里把这个技能打开。
 6. 新开对话，直接讲你的事。
 
-用终端打包的命令，写在 [高级安装](#advanced) 里，每一行都有解释。上传失败时，把同一份 `SKILL.md` 放进项目知识库即可，不必改文件。
+用终端打包的命令是 [高级安装](#advanced) 里的 Claude 那一段，每一行都有解释。上传失败时，把同一份 `SKILL.md` 放进项目知识库即可，不必改文件。
 
 <a id="grok"></a>
 
@@ -584,16 +584,29 @@ Get-Item "$env:USERPROFILE\.claude\skills\faze600\SKILL.md", "$env:USERPROFILE\.
 
 `$env:USERPROFILE` 是 Windows 上的用户主目录。`New-Item` 建立文件夹。`Remove-Item` 只删除旧的 faze600 副本。`Copy-Item -Recurse` 相当于 Mac 上的 `cp -R`。最后一行 `Get-Item` 若打印出四个 `SKILL.md`，就是安装好了。
 
-### 上传到 Claude 或 Gemini 用的 zip
+### 给 Claude 和 Gemini 分别打包
 
-在克隆下来的仓库根目录执行（那里能同时看到 `README.md` 和内层 `faze600` 文件夹）：
+两家要的压缩包形状不一样。在克隆下来的仓库根目录执行（那里能同时看到 `README.md` 和内层 `faze600` 文件夹）。
+
+Claude 要文件夹包在外面，路径是 `faze600/SKILL.md`：
 
 ```bash
-zip -r faze600-skill.zip faze600
-unzip -l faze600-skill.zip
+zip -r faze600-claude.zip faze600
+unzip -l faze600-claude.zip
 ```
 
-`zip -r` 把内层 `faze600` 文件夹打成压缩包。`unzip -l` 只列出内容，不会解压。列表里应该出现 `faze600/SKILL.md`。若第一行是 `SKILL.md` 而前面没有 `faze600/`，说明包错了层级，回到文件夹右键压缩那一小节重做。
+`zip -r` 把内层 `faze600` 文件夹打成压缩包。`unzip -l` 只列出内容，不会解压。列表里应该出现 `faze600/SKILL.md`。若第一行是 `SKILL.md` 而前面没有 `faze600/`，说明包错了层级。回到 Claude 那一节，对文件夹右键压缩，不要只压缩里面的文件。
+
+Gemini 要 `SKILL.md` 躺在压缩包的最外层。套了 `faze600/` 的那一包它会拒绝：
+
+```bash
+cd faze600
+zip -r ../faze600-gemini.zip SKILL.md
+cd ..
+unzip -l faze600-gemini.zip
+```
+
+`cd faze600` 进入放着说明书的那一层。`zip` 把压缩包写到上一层，包里只有 `SKILL.md`。`cd ..` 回到仓库根目录。`unzip -l` 的列表里应该是 `SKILL.md`，前面没有文件夹名。也可以不打包，在 Gemini 的上传窗口里直接选 `SKILL.md`，或直接选这个文件夹。
 
 ### 装好之后怎么开口
 

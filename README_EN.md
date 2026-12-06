@@ -435,7 +435,7 @@ On personal Google accounts, Gems have been moving to Skills since November 2026
 2. In the sidebar, click **Customize**. If you do not see it, click **More** first.
 3. Click **Skills**.
 4. Click **Create**, then **Upload**.
-5. Select `SKILL.md` directly. You can also select the folder named `faze600` that contains `SKILL.md` as a direct child, or a zip of that folder. Do not upload a zip of the whole repository. The outer layer of that zip is the README.
+5. Select `SKILL.md` directly. You can also select the folder itself, the one whose first level is `SKILL.md`. If the page accepts only a zip, use the [Gemini archive](#advanced): `SKILL.md` has to sit at the top of the zip. Gemini rejects the Claude archive, because that one hides the file inside a `faze600/` folder. Do not upload a zip of the whole repository. The outer layer of that zip is the README.
 6. Check that the name is `faze600`. If you want, add the [short standing instruction](#starter) to the instructions field.
 7. Click **Create**.
 8. In a later chat, type `/faze600`. Google's help says the slash may later become `@`. You can also just describe the situation.
@@ -484,7 +484,7 @@ A computer is the easy way. On a phone, use a Project instead.
 5. Turn the skill on in the skills list.
 6. Start a new chat and describe the situation.
 
-The terminal commands that build this zip are in [Advanced install](#advanced), with a plain-language line for each command. If upload fails, put the same `SKILL.md` into project knowledge and leave the file unedited.
+The terminal commands for this zip are the Claude block in [Advanced install](#advanced), with a plain-language line for each command. If upload fails, put the same `SKILL.md` into project knowledge and leave the file unedited.
 
 <a id="grok"></a>
 
@@ -634,16 +634,29 @@ Get-Item "$env:USERPROFILE\.claude\skills\faze600\SKILL.md", "$env:USERPROFILE\.
 
 `$env:USERPROFILE` is the Windows home directory. `New-Item` creates folders. `Remove-Item` deletes only an old faze600 copy. `Copy-Item -Recurse` is the Windows counterpart of `cp -R`. If the last `Get-Item` prints four `SKILL.md` paths, the install is in place.
 
-### Zip for a Claude or Gemini skill upload
+### Separate zips for Claude and Gemini
 
-Run this at the repository root (the folder that contains both `README.md` and the inner `faze600` directory):
+The two products want different archive shapes. Run these at the repository root (the folder that contains both `README.md` and the inner `faze600` directory).
+
+Claude wants the folder wrapped around the file, so the path inside the zip is `faze600/SKILL.md`:
 
 ```bash
-zip -r faze600-skill.zip faze600
-unzip -l faze600-skill.zip
+zip -r faze600-claude.zip faze600
+unzip -l faze600-claude.zip
 ```
 
-`zip -r` packs the inner `faze600` folder. `unzip -l` lists the archive and does not extract it. The list should include `faze600/SKILL.md`. If the first entry is `SKILL.md` with no `faze600/` in front, the archive has the wrong shape. Go back to the right-click compress step and compress the folder, not the files inside it.
+`zip -r` packs the inner `faze600` folder. `unzip -l` lists the archive and does not extract it. The list should include `faze600/SKILL.md`. If the first entry is `SKILL.md` with no `faze600/` in front, the archive has the wrong shape. Go back to the Claude section and compress the folder, not the file inside it.
+
+Gemini wants `SKILL.md` at the top of the zip. It rejects the Claude archive, because the file is one folder down:
+
+```bash
+cd faze600
+zip -r ../faze600-gemini.zip SKILL.md
+cd ..
+unzip -l faze600-gemini.zip
+```
+
+`cd faze600` enters the folder that holds the instruction file. `zip` writes the archive one level up, and the only entry is `SKILL.md`. `cd ..` returns to the repository root. `unzip -l` should list `SKILL.md` with no folder in front of it. You can also skip the zip and, in Gemini's upload window, select `SKILL.md` itself or select this folder.
 
 ### How to start after install
 
