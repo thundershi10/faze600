@@ -123,11 +123,11 @@ You can send either language. If you send the English one, still keep the starte
 
 | Platform | Recommended method | Permanent setup? | Notes |
 | --- | --- | --- | --- |
-| [ChatGPT](#chatgpt) | Upload the file in a chat. For a permanent setup, create a Project | Yes. A Project, or a custom GPT | Put only the short instruction in the instruction box. Upload the full file |
+| [ChatGPT](#chatgpt) | Upload the file in a chat. For a permanent setup, use a Project, or a custom GPT where your workspace still allows one | Yes. A Project. A custom GPT depends on the account | [Install kit](dist/faze600-chatgpt.zip). The instruction box gets the short text only |
 | [Gemini](#gemini) | On a personal account, upload it as a Skill | Yes. Skills. Some accounts still have Gems | From November 2026, Gems on personal accounts are moving to Skills |
 | [Claude](#claude) | Upload into project knowledge. On a computer you can also upload a skill zip | Yes. A Project or Skills | The folder inside the skill zip must be named `faze600` |
 | [Grok](#grok) | On grok.com, upload with "+". For a permanent setup, put it in a Project | Yes, if your account shows Projects | Use grok.com. If there is no Project control, upload each time |
-| [Doubao / Kimi / DeepSeek / Qianwen / Yuanbao / ChatGLM](#other-apps) | Upload in a new chat, then send the starter | Only if that app has an agent builder | If it does not, upload each time. That still works |
+| [Doubao / Kimi / DeepSeek / Qianwen / Yuanbao / ChatGLM](#other-apps) | Upload in a new chat, then send the starter | Doubao can save an agent | [Doubao kit](dist/faze600-doubao.zip). Without an agent, upload each time |
 | [Claude Code / Cursor / Codex](#advanced) | Copy the `faze600` folder into the skills directory | Yes | Needs a computer. Each command is explained in the advanced section |
 
 <a id="contents"></a>
@@ -435,13 +435,13 @@ The official flow is: in the sidebar, hover Projects and click "+" for a new pro
 
 ### ChatGPT: a custom GPT (permanent)
 
-The entry point changes a lot. Common labels are GPTs, Explore GPTs, then Create.
+Ready-made kit: [dist/faze600-chatgpt.zip](dist/faze600-chatgpt.zip). It has the name, description, four conversation starters, Instructions (2,636 characters), and `faze600-SKILL.md` for Knowledge. The click path is in `安装说明.md` inside the zip.
 
-1. Find the control that creates a GPT. If the whole site has none, use a Project or a one-off upload.
-2. On the configuration page, set the name to `极简人生法则600`.
-3. Paste the [short standing instruction](#starter) into Instructions.
-4. Under Knowledge, upload `SKILL.md`.
-5. Save. Open this GPT from the sidebar next time.
+OpenAI's help names the entry **Explore GPTs** in the sidebar, or [chatgpt.com/gpts](https://chatgpt.com/gpts), then **Create**. Use the Configuration view. The fields are Name, Description, Conversation starters, Instructions, and Knowledge.
+
+That same help page says personal accounts, including Free, Go, Plus, and Pro, cannot create a new GPT. A work or school workspace depends on the admin. If you do not see Create, use a Project or a one-off upload. Paying for Plus does not, by that page, unlock creation.
+
+When sharing is available, the documented levels include **Invite-only** (on a personal account, that is only you) and **Anyone with the link**. Turn **Web search** off. **Code Interpreter & Data Analysis** is optional.
 
 If Settings also has Custom instructions, that field is a short preference for every chat. It will not hold this file. Keep the full text on the project or on the GPT's knowledge.
 
@@ -548,6 +548,8 @@ The project page is [grok.com/project](https://grok.com/project). Public xAI pag
 
 ## Doubao, Kimi, and others
 
+Doubao kit: [dist/faze600-doubao.zip](dist/faze600-doubao.zip). It has the name, intro, opening line, a short persona (896 characters) and a longer optional one, plus `faze600-SKILL.md` and a `.txt` copy. The steps are in `安装说明.md` inside the zip. DeepSeek, Kimi, Tongyi Qianwen, and Yuanbao can reuse the "upload the file in a chat" path from that note.
+
 These products do not share one set of buttons. The shared path is three steps. Then use the table to see whether an agent builder exists.
 
 1. Open a site from the table, sign in, and start a new chat.
@@ -558,7 +560,7 @@ For a permanent setup, look for "智能体" (agent), "创建智能体" (create a
 
 | Product | Open | Permanent entry (the label changes) |
 | --- | --- | --- |
-| Doubao 豆包 | [doubao.com](https://www.doubao.com) | 智能体 (agent) |
+| Doubao 豆包 | [doubao.com](https://www.doubao.com) | 智能体 (agent). Kit: [dist/faze600-doubao.zip](dist/faze600-doubao.zip) |
 | Kimi | [kimi.com](https://www.kimi.com) | 智能体, or Kimi+ |
 | DeepSeek | [chat.deepseek.com](https://chat.deepseek.com) | The website often has no separate agent builder. Upload each time |
 | Tongyi Qianwen 通义千问 | [qianwen.com](https://www.qianwen.com) | 智能体 |

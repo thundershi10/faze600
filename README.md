@@ -111,11 +111,11 @@ ChatGPT、Gemini、Claude、Grok 四家的逐步点击在下面。其他中文�
 
 | 平台 | 建议做法 | 能长期保存吗 | 说明 |
 | --- | --- | --- | --- |
-| [ChatGPT](#chatgpt) | 对话里上传文件。要长期就建项目 | 能。项目；或自定义 GPT | 指令框只贴短指令。全文用上传 |
+| [ChatGPT](#chatgpt) | 对话里上传文件。要长期就用项目，或工作区里的自定义 GPT | 能。项目；自定义 GPT 看账号 | [安装包](dist/faze600-chatgpt.zip)。指令框只贴短指令 |
 | [Gemini](#gemini) | 个人账号优先上传为 Skill | 能。Skills；部分账号仍是 Gems | 2026 年 11 月起个人账号的 Gems 在改成 Skills |
 | [Claude](#claude) | 项目知识库上传；电脑上也可上传技能 zip | 能。项目或 Skills | 技能 zip 里文件夹名必须是 `faze600` |
 | [Grok](#grok) | 在 grok.com 用「＋」上传。要长期就放进 Project | 能，如果你的账号看得到 Projects | 用 grok.com。没有项目就每次上传 |
-| [豆包 / Kimi / DeepSeek / 通义千问 / 元宝 / 智谱清言](#other-apps) | 新对话上传文件，再发开工口令 | 看有没有「智能体」 | 没有就每次上传，一样能用 |
+| [豆包 / Kimi / DeepSeek / 通义千问 / 元宝 / 智谱清言](#other-apps) | 新对话上传文件，再发开工口令 | 豆包可以做成智能体 | [豆包安装包](dist/faze600-doubao.zip)。没有智能体就每次上传 |
 | [Claude Code / Cursor / Codex](#advanced) | 把 `faze600` 文件夹放进技能目录 | 能 | 需要电脑。命令在高级安装里逐行解释 |
 
 <a id="contents"></a>
@@ -389,13 +389,13 @@ faze600 是一份 AI 技能说明书。技能（skill）就是一个名为 `SKIL
 
 ### ChatGPT：自定义 GPT（长期）
 
-入口名字变化很大，常见的是侧边栏里的 GPTs、Explore GPTs、探索 GPT，然后是 Create（创建）。
+现成的安装包：[dist/faze600-chatgpt.zip](dist/faze600-chatgpt.zip)。里面有名称、简介、四句开场、一段 2636 个字符的 Instructions，以及要上传的 `faze600-SKILL.md`。逐步点击写在压缩包里的 `安装说明.md`。
 
-1. 找到创建 GPT 的入口。整站都找不到，就用上面的项目或一次性上传。
-2. 在配置页，Name 填 `极简人生法则600`。
-3. Instructions 粘贴 [长期短指令](#starter)。
-4. Knowledge（知识）上传 `SKILL.md`。
-5. 保存。以后从侧边栏打开这个 GPT。
+OpenAI 帮助文档写的入口是侧边栏 **Explore GPTs**，或打开 [chatgpt.com/gpts](https://chatgpt.com/gpts)，然后 **Create**。配置页用 Configuration view，字段是 Name、Description、Conversation starters、Instructions、Knowledge。
+
+同一份帮助还写明：个人账号，包括 Free、Go、Plus 和 Pro，目前不能新建 GPT。公司或学校的工作区要看管理员是否开放。看不到 Create，就用上面的项目或一次性上传，不必为了这个按钮升级。
+
+分享时文档里的级别包括 **Invite-only**（个人账号上就是只有你）和 **Anyone with the link**（拿到链接的人）。能力开关里，**Web search** 建议关掉，**Code Interpreter & Data Analysis** 可选。
 
 设置里若另有「自定义指令 / Custom instructions」，那是对所有对话生效的短偏好，放不下这整份文件。全文放在项目或 GPT 的知识里。
 
@@ -502,6 +502,8 @@ faze600 是一份 AI 技能说明书。技能（skill）就是一个名为 `SKIL
 
 ## 豆包、Kimi 和其他
 
+豆包的安装包：[dist/faze600-doubao.zip](dist/faze600-doubao.zip)。里面有名称、简介、开场白、两段设定（短的 896 个字符），以及 `faze600-SKILL.md` 和一份 `.txt`。逐步点击在包里的 `安装说明.md`。DeepSeek、Kimi、通义千问、元宝可以沿用那份说明里的「对话里上传文件」。
+
 这些产品的按钮不统一。共用的做法只有三步，然后对照表格看有没有「智能体」。
 
 1. 打开下表里的网站，登录，新开一个对话。
@@ -512,7 +514,7 @@ faze600 是一份 AI 技能说明书。技能（skill）就是一个名为 `SKIL
 
 | 产品 | 打开 | 长期入口（名称会变） |
 | --- | --- | --- |
-| 豆包 | [doubao.com](https://www.doubao.com) | 智能体 |
+| 豆包 | [doubao.com](https://www.doubao.com) | 智能体。安装包 [dist/faze600-doubao.zip](dist/faze600-doubao.zip) |
 | Kimi | [kimi.com](https://www.kimi.com) | 智能体或 Kimi+ |
 | DeepSeek | [chat.deepseek.com](https://chat.deepseek.com) | 网页版常常没有单独的智能体，每次上传即可 |
 | 通义千问 | [qianwen.com](https://www.qianwen.com) | 智能体 |
