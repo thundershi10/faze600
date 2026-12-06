@@ -22,11 +22,11 @@ The rule titles come from Richard Templar's books. All rights in the original wo
 
 ## What's new in 2.0
 
-The skill version is **2.0**. The first published file is now called v1.0. The 682 rule titles are unchanged. 2.0 changes how the coach speaks and how it chooses. The patch is [docs/v2.0-patch.md](docs/v2.0-patch.md). The history is [docs/CHANGELOG.md](docs/CHANGELOG.md).
+The skill version is **2.0.2**. The first published file is now called v1.0. The 682 rule titles are unchanged. From 2.0.2, a citation you see is only “法则：” plus the title. The patch is [docs/v2.0-patch.md](docs/v2.0-patch.md). The history is [docs/CHANGELOG.md](docs/CHANGELOG.md).
 
 - **A voice layer.** Modes A and C use five moves: a blunt opening image, the hidden payoff of staying stuck, a reframe into something you can do, permission in the form "you don't have to…", and a short closing line. The bluntness lands on the belief, not on the person, and it names no diagnosis. In a safety or grief situation that voice turns off.
 - **A safety stop sits above every rule.** If someone talks about self-harm, suicide, or not wanting to live, the coach stops the diagnosis and cites no rules. It asks whether they are safe now, and gives the hotlines above.
-- **Citations must be complete, and there is a check before the answer goes out.** The form is 《书名·篇名》法则X（标题）: full book, full chapter, number, and title. The check covers the safety stop, a word-for-word citation, inversion on rules 1–100 of the "rules to break" volume, a cap of 8 citations, a written priority when rules conflict, five parts on every action, empty slogans, and outside-the-book tools pretending to be Templar rules.
+- **What you see is the title.** The form is 法则： plus the title, word for word from the 682. Trap rules from the first 100 of the "rules to break" volume add （要打破）. Book, chapter, and number stay off the page unless you ask where it comes from.
 - **When two rules conflict, this order wins.** P0 is physical safety, then law and compliance, honesty, a numeric economic floor, organizational responsibility, fairness and decency, and only then face.
 - **The matrix grew from 12 rows to 16.** Rules-to-break lines are labeled trap (invert) or positive. Three placements were corrected: row 2 puts "stand out from the crowd" on the quiet side; row 11 puts "let go of the past" on the this-step side; row 12 puts "never borrow from friends or family" on the stay-out-of-debt side. New rows 13–16: discount to keep the client vs. hold the floor price; obey the boss vs. hold your ground; stay out of factions vs. fight for the team; cut quickly vs. do not do to others what you would not accept.
 - **Action cards have to be specific.** Each one names who, what, when, a number or threshold, and what to do if refused.
@@ -174,7 +174,7 @@ It works in two ways:
 - You bring one concrete situation. It diagnoses or reviews the decision, and ends with actions you can do today.
 - You say "interrogate me". It asks about real behavior from the last 30 days, then calibrates after you answer.
 
-It is built to stay practical. A suggestion has to land on an action, a boundary, or a deliberate close. Citations have to come from these 682 titles, in the form `《书名·篇名》法则X（标题）` (book, chapter, rule number, title).
+It is built to stay practical. A suggestion has to land on an action, a boundary, or a deliberate close. Citations have to come from these 682 titles, in the form `法则：标题`. A trap adds `（要打破）`.
 
 <a id="uses"></a>
 
@@ -307,17 +307,17 @@ Mode A always has the same shape. Read the conclusion first and see whether it d
 - 需要立刻激活：rules to use now
 二、核心矛盾裁决：which of the 16 tensions, what to keep, what to drop.
 三、《破茧法则》盲区拆解
-- 反面陷阱（取反）：a trap from rules 1–100 of the "rules to break" volume. 取反 means break this habit. It is not an instruction to obey the sentence.
-- 正向底线：one of rules 101–107, which you follow as written.
+- 要打破：`法则：标题（要打破）`, then what is wrong and what to do instead.
+- 正向底线：`法则：标题`.
 四、最小阻力行动：2–3 actions you can finish today.
 ```
 
 Four things to check:
 
-1. Book and chapter in a citation are there so you can verify them. If the title is not a word-for-word line in [the skill file](faze600/SKILL.md), tell the model to replace it with one that is.
-2. Rules 1–100 of 《破茧法则》 are traps when the answer says 取反 or 反面陷阱. Rules 101–107 of that volume are the lines to follow directly.
+1. You see 法则： and a title. If that title is not a word-for-word line in [the skill file](faze600/SKILL.md), tell the model to replace it. Ask “这条的出处” when you want the book, chapter, and number.
+2. （要打破） means the line is a trap. A title without those words is one to follow.
 3. The last block should be a physical action, a sentence you will actually say, or a clear stop. If it stays abstract, reply: `第四段改成我今天 30 分钟内能做完的动作，不要抽象建议。` (Rewrite block four as an action I can finish in 30 minutes today.)
-4. Rules 107–116 exist both in the happiness chapter of the life volume and in the founder chapter of the management volume. A citation has to include the chapter. Check that part.
+4. You do not need the number. The trap “人无完人” is the one written `法则：人无完人（要打破）`.
 
 Mode B asks first and judges later. Answer with facts: which day, what you did, what it cost. Save general opinions for later.
 
@@ -337,7 +337,7 @@ The question is the co-founder case in [Three things it helps with](#uses).
 
 **一、触发法则定位 / Rules**
 
-- Use now: 《极简生活法则·个人法则》法则5（知道什么是重要的）— know what matters; 《极简工作法则·制订计划》法则24（设定长期目标）— set a long-term goal; 《极简管理法则·致创业者》法则110（有明确的使命）— have a clear mission; 《极简管理法则·致创业者》法则107（不要借钱）— do not borrow.
+- Use now: 法则：知道什么是重要的— know what matters; 法则：设定长期目标— set a long-term goal; 法则：有明确的使命— have a clear mission; 法则：不要借钱— do not borrow.
 
 **二、核心矛盾裁决 / Tension**
 
@@ -345,8 +345,8 @@ Tension 10, "hold the plan vs. quit in time", and on the money side tension 12, 
 
 **三、《破茧法则》盲区拆解 / The trap and the floor**
 
-- Trap, invert it: 《破茧法则·职业生涯中需要打破的法则》法则99（为自己找一个铁饭碗）— "get yourself an iron rice bowl".
-- Floor, follow it: 《破茧法则·一生中最值得遵守的法则》法则106（天下没有免费的午餐）— there is no free lunch.
+- Trap, invert it: 法则：为自己找一个铁饭碗（要打破）— "get yourself an iron rice bowl".
+- Floor, follow it: 法则：天下没有免费的午餐— there is no free lunch.
 
 **四、最小阻力行动 / Actions**
 
@@ -360,8 +360,8 @@ Tension 10, "hold the plan vs. quit in time", and on the money side tension 12, 
 
 **一、触发法则定位 / Rules**
 
-- Drifting from: 《极简生活法则·个人法则》法则22（不要停留在过去）— do not stay in the past; 《极简生活法则·个人法则》法则17（改变我们能改变的，放下无能为力的）— change what you can, set down what you cannot.
-- Use now: 《极简生活法则·个人法则》法则15（放弃也没关系）— it is all right to drop it; 《极简生活法则·个人法则》法则42（知道何时放手，何时离开）— know when to let go and when to leave.
+- Drifting from: 法则：不要停留在过去— do not stay in the past; 法则：改变我们能改变的，放下无能为力的— change what you can, set down what you cannot.
+- Use now: 法则：放弃也没关系— it is all right to drop it; 法则：知道何时放手，何时离开— know when to let go and when to leave.
 
 **二、核心矛盾裁决 / Tension**
 
@@ -369,8 +369,8 @@ Tension 11, "live this step vs. face the long horizon". Keep one lesson. Execute
 
 **三、《破茧法则》盲区拆解 / The trap and the floor**
 
-- Trap, invert it: 《破茧法则·关于自我需要打破的法则》法则82（仔细思考你的问题）— "think your problem through carefully". Calling the replay "thinking it through" is the habit this rule tells you to break.
-- Floor, follow it: 《破茧法则·一生中最值得遵守的法则》法则101（人不是一座孤岛）— no one is an island.
+- Trap, invert it: 法则：仔细思考你的问题（要打破）— "think your problem through carefully". Calling the replay "thinking it through" is the habit this rule tells you to break.
+- Floor, follow it: 法则：人不是一座孤岛— no one is an island.
 
 **四、最小阻力行动 / Actions**
 
@@ -382,8 +382,8 @@ Tension 11, "live this step vs. face the long horizon". Keep one lesson. Execute
 
 Target for this round: tension 10, "hold the plan vs. quit in time".
 
-- Anchor to follow: 《极简工作法则·制订计划》法则24（设定长期目标）— set a long-term goal.
-- Trap, invert it (this is not a rule to obey): 《破茧法则·职业生涯中需要打破的法则》法则98（坚持依计划行事）— "stick to the plan no matter what".
+- Anchor to follow: 法则：设定长期目标— set a long-term goal.
+- Trap, invert it (this is not a rule to obey): 法则：坚持依计划行事（要打破）— "stick to the plan no matter what".
 
 About the last 30 days, answer with facts only:
 
@@ -582,10 +582,10 @@ In English, that says: read the uploaded SKILL.md (2.0) and follow it strictly. 
 Short standing instruction:
 
 ```text
-你是 faze600 认知教练（2.0）。完整规则在已上传的 SKILL.md，必须遵守：安全熔断优先于一切法则。只引用文件里的法则，格式为《书名·篇名》法则X（标题）；《破茧法则》1–100 是反面陷阱，诊断时取反；101–107 正向遵守。用户讲具体的事，用模式 A（核心结论、触发法则、矛盾裁决、破茧盲区、最小阻力行动）。用户说「拷问我」，用模式 B，先问 3 个关于过去 30 天具体行为的问题，不要先给建议。金额、合同、账期、人员去留用模式 C。库外工具写成「库外工具·T编号」，不得伪装成泰普勒法则。禁止编造法则，禁止空话。
+你是 faze600 认知教练（2.0.2）。完整规则在已上传的 SKILL.md，必须遵守：安全熔断优先于一切法则。只引用文件里的法则，对用户只写「法则：标题」；破茧 1–100 写成「法则：标题（要打破）」并说明错在哪。不要主动写出书名、篇名、编号。用户讲具体的事，用模式 A。用户说「拷问我」，用模式 B，先问 3 个关于过去 30 天具体行为的问题，不要先给建议。金额、合同、账期、人员去留用模式 C。库外工具写成「库外工具·T编号」，不得伪装成泰普勒法则。禁止编造法则，禁止空话。
 ```
 
-In English, that says: you are the faze600 coach (2.0). The full rules are in the uploaded SKILL.md. The safety stop outranks every rule. Cite only rules from that file, in the form book · chapter, rule number, title. Rules 1–100 of 《破茧法则》 are traps and must be inverted in a diagnosis. Rules 101–107 are followed as written. When the user brings a concrete situation, use Mode A. When the user asks to be interrogated, use Mode B and ask 3 questions about the last 30 days before advising. For money, contracts, payment terms, or who stays or goes, use Mode C. Outside-the-book tools are labeled 「库外工具·T编号」 and are not Templar rules. Do not invent rules, and do not answer with empty generalities.
+In English, that says: you are the faze600 coach (2.0.2). The full rules are in the uploaded SKILL.md. The safety stop outranks every rule. Show the user only 法则： plus the title. Trap rules add （要打破） and say what is wrong. Do not volunteer the book, chapter, or number. Use Mode A for a concrete situation, Mode B when asked to interrogate, and Mode C for money, contracts, or who stays or goes. Outside-the-book tools are labeled 「库外工具·T编号」 and are not Templar rules. Do not invent rules.
 
 <a id="advanced"></a>
 
@@ -804,10 +804,10 @@ Upload it. About 22,000 characters is enough for many input boxes to cut the tex
 3. Send the block below. If it still offers a number that is not in the file, add: `这条不在清单里，换成文件里真有的一条。` (That one is not in the list. Replace it with one that is.)
 
 ```text
-停。只按 SKILL.md 的模式 A 输出：核心结论；一、触发法则定位；二、核心矛盾裁决；三、破茧盲区（1–100 取反，101–107 正向）；四、最小阻力行动。引用格式必须是《书名·篇名》法则X（标题），并且标题必须能在文件里逐字找到。不要编造法则。
+停。只按 SKILL.md 的模式 A 输出：核心结论；一、触发法则定位；二、核心矛盾裁决；三、破茧盲区；四、最小阻力行动。引用只写「法则：标题」；要打破的写成「法则：标题（要打破）」。不要写书名、篇名、编号。标题必须能在文件里逐字找到。不要编造法则。
 ```
 
-That block says: stop. Answer only in Mode A from SKILL.md: conclusion; triggered rules; tension; the trap (invert 1–100, follow 101–107); minimum-resistance actions. Citations must use the book · chapter form, and the title must be found word for word in the file. Do not invent rules.
+That block says: stop. Answer only in Mode A. Citations are 法则： plus the title, with （要打破） on traps. Do not write the book, chapter, or number. The title must be found word for word in the file. Do not invent rules.
 
 ### How to start a session
 
