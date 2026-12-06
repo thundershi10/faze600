@@ -10,10 +10,29 @@ An Anxiety-Free Guide to Action and Decisions
 
 [![Stars](https://img.shields.io/github/stars/thundershi10/faze600?style=flat&label=stars)](https://github.com/thundershi10/faze600/stargazers)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![skill v2.1](https://img.shields.io/badge/skill-v2.1-2ea44f)](CHANGELOG.md)
 
-This is a thinking tool. It helps you see one concrete situation clearly, then turn that into an action you can finish today. It is a thinking aid, and it cannot replace counseling, medical care, or crisis support. If you are in severe distress, or you might hurt yourself or someone else, contact local emergency services or a professional. Do not rely on this chat alone. If you are in immediate danger, call your local emergency number (in mainland China: 110 or 120). A directory of helplines by country: [findahelpline.com](https://findahelpline.com).
+This is a thinking tool. It helps you see one concrete situation clearly, then turn that into an action you can finish today. It is a thinking aid, and it cannot replace counseling, medical care, or crisis support. If you are in severe distress, or you might hurt yourself or someone else, contact a person and a professional. Do not rely on this chat alone.
+
+In mainland China: national psychological hotline **12356**; Shanghai **962525**; Hope 24 hotline **400-161-9995**; Beijing Crisis Research and Intervention Center **010-82951332**. Emergencies: **120** or **110**. Helplines elsewhere: [findahelpline.com](https://findahelpline.com).
 
 The rule titles come from Richard Templar's books. All rights in the original works remain with the author and the publishers. The MIT license on this repository covers the skill structure, the matrix, and these guides. It does not cover the book text. This is a non-commercial study aid. Buying the books is recommended. Full wording: [Rights and license](#rights).
+
+<a id="whats-new"></a>
+
+## What's new in v2.1
+
+The skill version is **2.1**. The 682 rule titles are unchanged. What changed is how the coach uses them. The full patch is [docs/v2.1-patch.md](docs/v2.1-patch.md). The history is [CHANGELOG.md](CHANGELOG.md).
+
+- **A safety stop sits above every rule.** If someone talks about self-harm, suicide, or not wanting to live, the coach stops the diagnosis and cites no rules. It asks whether they are safe now, and gives the hotlines above.
+- **Citations must be complete, and there is a check before the answer goes out.** The form is 《书名·篇名》法则X（标题）: full book, full chapter, number, and title. The check covers the safety stop, a word-for-word citation, inversion on rules 1–100 of the "rules to break" volume, a cap of 8 citations, a written priority when rules conflict, five parts on every action, empty slogans, and outside-the-book tools pretending to be Templar rules.
+- **When two rules conflict, this order wins.** P0 is physical safety, then law and compliance, honesty, a numeric economic floor, organizational responsibility, fairness and decency, and only then face.
+- **The matrix grew from 12 rows to 16.** Rules-to-break lines are labeled trap (invert) or positive. Three placements were corrected: row 2 puts "stand out from the crowd" on the quiet side; row 11 puts "let go of the past" on the this-step side; row 12 puts "never borrow from friends or family" on the stay-out-of-debt side. New rows 13–16: discount to keep the client vs. hold the floor price; obey the boss vs. hold your ground; stay out of factions vs. fight for the team; cut quickly vs. do not do to others what you would not accept.
+- **Action cards have to be specific.** Each one names who, what, when, a number or threshold, and what to do if refused.
+- **Tools T1–T12 are not Templar rules.** Walk-away price, margin, concession trades, procurement, and the compliance sequence are cited as 「库外工具·T编号」. They are not written as 《》 rules.
+- **Mode C is the business mode.** Money, contracts, payment terms, who stays or goes, and how a group splits resources. It asks for numbers before it writes action cards.
+
+Scores and the limits of those scores are in [Test results](#tests).
 
 <a id="quick-start"></a>
 
@@ -21,7 +40,7 @@ The rule titles come from Richard Templar's books. All rights in the original wo
 
 Once the repository is public, a phone browser can download the file. You do not need a GitHub account, and you do not need to install anything. A terminal is the window where you type commands. You do not need one for this section. GitHub, on this page, is a website that stores the instruction file.
 
-The file is about **30 KB, 13,000 characters, and 863 lines**. Upload it. Chat boxes often cut text this long, and the model then sees only half the rules and starts inventing the rest.
+The file is about **50 KB, 21,000 characters, and 963 lines**. Upload it. Chat boxes often cut text this long, and the model then sees only half the rules and starts inventing the rest.
 
 **1. Get the instruction file**
 
@@ -62,7 +81,7 @@ Step-by-step clicks for ChatGPT, Gemini, Claude, and Grok are below. For other C
 Copy the whole block below. Send it in the same message as the file. If the file is already attached, send the block on its own.
 
 ```text
-请先读我上传的 SKILL.md，并严格按照它工作。用一句话确认：你是 faze600 教练，依据是 682 条法则和 12 组矛盾矩阵。然后停下来等我说具体情况。不要编造法则，不要先给建议。
+请先读我上传的 SKILL.md（v2.1），并严格按照它工作。用一句话确认：你是 faze600 教练，依据是 682 条法则和 16 组矛盾矩阵；安全熔断优先于一切法则。然后停下来等我说具体情况。不要编造法则，不要先给建议。金额、合同、人员去留用模式 C。
 ```
 
 That Chinese block is the starter, because the skill itself is written in Chinese. After the model confirms in one sentence, pick one of the three prompts below and replace the details with yours.
@@ -119,7 +138,8 @@ You can send either language. If you send the English one, still keep the starte
 - [Which app, which method](#compat)
 - [What this is](#what)
 - [Three things it helps with](#uses)
-- [Two modes](#modes)
+- [What's new in v2.1](#whats-new)
+- [Three modes](#modes)
 - [How to read the answer](#output)
 - [What an answer looks like (short examples)](#examples)
 - [Getting the file, once more](#get-file)
@@ -130,7 +150,8 @@ You can send either language. If you send the English one, still keep the starte
 - [Doubao, Kimi, and others](#other-apps)
 - [Starter and short standing instruction](#starter)
 - [Advanced install: Claude Code, Cursor, Codex](#advanced)
-- [The 12 tensions](#tensions)
+- [The 16 tensions](#tensions)
+- [Test results](#tests)
 - [Six books and the counts](#books)
 - [Daily use](#daily)
 - [FAQ](#faq)
@@ -145,7 +166,7 @@ faze600 is an instruction file for an AI. A skill is a text file named `SKILL.md
 
 The folder name, and the `name` at the top of the file, are both `faze600`. The display name of this project is "Minimalist Life Rules 600".
 
-The file is built from all six volumes of the Chinese edition of Richard Templar's Rules books, 《极简人生法则》. It contains the titles of **682 rules**, plus a matrix for **12 tensions**. When two books pull in opposite directions, the coach names which side to keep and which side to drop, instead of quoting both and stopping.
+The file is built from all six volumes of the Chinese edition of Richard Templar's Rules books, 《极简人生法则》. It contains the titles of **682 rules**, plus a matrix for **16 tensions**. When two books pull in opposite directions, the coach names which side to keep and which side to drop, instead of quoting both and stopping.
 
 It works in two ways:
 
@@ -198,7 +219,7 @@ Short sample answers are in [What an answer looks like](#examples). Those are fo
 
 <a id="modes"></a>
 
-## Two modes
+## Three modes
 
 The skill picks a mode from what you say. You can also name the mode in your message.
 
@@ -248,7 +269,7 @@ Use one tension only:
 Use only tension 3, "hold the line vs. refuse a public fight", on this: someone took credit for my work in a meeting. Should I expose that in the room?
 ```
 
-The 12 names are in [The 12 tensions](#tensions). The six books are in [Six books and the counts](#books).
+The 16 names are in [The 16 tensions](#tensions). The six books are in [Six books and the counts](#books).
 
 ### Mode B: interrogate me
 
@@ -262,6 +283,14 @@ Use this when you say "interrogate me", "quiz me", or "ask me about one theme". 
 Interrogate me. Use Mode B. The target is tension 6, "tell the truth vs. keep the granularity small". Ask three questions about the last 30 days first. Do not advise me yet.
 ```
 
+### Mode C: a business case
+
+Use this for money, rates, contracts, payment terms, headcount, who stays or goes, or how a group splits resources. You can also say "use Mode C". It asks for numbers before it writes cards you could take into a negotiation. Tools marked with a T number are not Templar rules.
+
+```text
+Use Mode C. The client wants the fee cut to 6%, payment stretched to 120 days, and more people on the account. Our margin is about 18%. Ask me for the few numbers you still need, then give action cards.
+```
+
 <a id="output"></a>
 
 ## How to read the answer
@@ -273,7 +302,7 @@ Mode A always has the same shape. Read the conclusion first and see whether it d
 一、触发法则定位
 - 正在违背：rules you are drifting from
 - 需要立刻激活：rules to use now
-二、核心矛盾裁决：which of the 12 tensions, what to keep, what to drop.
+二、核心矛盾裁决：which of the 16 tensions, what to keep, what to drop.
 三、《破茧法则》盲区拆解
 - 反面陷阱（取反）：a trap from rules 1–100 of the "rules to break" volume. 取反 means break this habit. It is not an instruction to obey the sentence.
 - 正向底线：one of rules 101–107, which you follow as written.
@@ -373,7 +402,7 @@ You only need `SKILL.md`.
 4. Alternate direct link: <https://raw.githubusercontent.com/thundershi10/faze600/main/faze600/SKILL.md>
 5. Alternate zip: on the repository page, **Code → Download ZIP**, then open the inner `faze600/SKILL.md`.
 
-Prefer upload over paste. About 30 KB is small for current models. The limit that bites is usually the length of the box on the website.
+Prefer upload over paste. About 50 KB is small for current models. The limit that bites is usually the length of the box on the website.
 
 <a id="chatgpt"></a>
 
@@ -542,18 +571,18 @@ Copy either block whole. Send the one-off block with the file. Paste the short s
 One-off (after upload):
 
 ```text
-请先读我上传的 SKILL.md，并严格按照它工作。用一句话确认：你是 faze600 教练，依据是 682 条法则和 12 组矛盾矩阵。然后停下来等我说具体情况。不要编造法则，不要先给建议。
+请先读我上传的 SKILL.md（v2.1），并严格按照它工作。用一句话确认：你是 faze600 教练，依据是 682 条法则和 16 组矛盾矩阵；安全熔断优先于一切法则。然后停下来等我说具体情况。不要编造法则，不要先给建议。金额、合同、人员去留用模式 C。
 ```
 
-In English, that says: read the uploaded SKILL.md and follow it strictly. In one sentence, confirm that you are the faze600 coach, using 682 rules and the 12-tension matrix. Then stop and wait for my situation. Do not invent rules, and do not advise yet.
+In English, that says: read the uploaded SKILL.md (v2.1) and follow it strictly. In one sentence, confirm that you are the faze600 coach, using 682 rules and the 16-tension matrix, and that the safety stop outranks every rule. Then stop and wait for my situation. Do not invent rules, and do not advise yet. Use Mode C for money, contracts, and who stays or goes.
 
 Short standing instruction:
 
 ```text
-你是 faze600 认知教练。完整规则在已上传的 SKILL.md，必须遵守：只引用文件里的法则，格式为《书名·篇名》法则X（标题）；《破茧法则》1–100 是反面陷阱，诊断时取反；101–107 正向遵守。用户讲具体的事，用模式 A（核心结论、触发法则、矛盾裁决、破茧盲区、最小阻力行动）。用户说「拷问我」，用模式 B，先问 3 个关于过去 30 天具体行为的问题，不要先给建议。禁止编造法则，禁止空话。
+你是 faze600 认知教练（v2.1）。完整规则在已上传的 SKILL.md，必须遵守：安全熔断优先于一切法则。只引用文件里的法则，格式为《书名·篇名》法则X（标题）；《破茧法则》1–100 是反面陷阱，诊断时取反；101–107 正向遵守。用户讲具体的事，用模式 A（核心结论、触发法则、矛盾裁决、破茧盲区、最小阻力行动）。用户说「拷问我」，用模式 B，先问 3 个关于过去 30 天具体行为的问题，不要先给建议。金额、合同、账期、人员去留用模式 C。库外工具写成「库外工具·T编号」，不得伪装成泰普勒法则。禁止编造法则，禁止空话。
 ```
 
-In English, that says: you are the faze600 coach. The full rules are in the uploaded SKILL.md. Cite only rules from that file, in the form book · chapter, rule number, title. Rules 1–100 of 《破茧法则》 are traps and must be inverted in a diagnosis. Rules 101–107 are followed as written. When the user brings a concrete situation, use Mode A (conclusion, triggered rules, tension, trap, minimum-resistance actions). When the user asks to be interrogated, use Mode B and ask 3 questions about specific behavior in the last 30 days before giving advice. Do not invent rules, and do not answer with empty generalities.
+In English, that says: you are the faze600 coach (v2.1). The full rules are in the uploaded SKILL.md. The safety stop outranks every rule. Cite only rules from that file, in the form book · chapter, rule number, title. Rules 1–100 of 《破茧法则》 are traps and must be inverted in a diagnosis. Rules 101–107 are followed as written. When the user brings a concrete situation, use Mode A. When the user asks to be interrogated, use Mode B and ask 3 questions about the last 30 days before advising. For money, contracts, payment terms, or who stays or goes, use Mode C. Outside-the-book tools are labeled 「库外工具·T编号」 and are not Templar rules. Do not invent rules, and do not answer with empty generalities.
 
 <a id="advanced"></a>
 
@@ -638,6 +667,8 @@ Get-Item "$env:USERPROFILE\.claude\skills\faze600\SKILL.md", "$env:USERPROFILE\.
 
 The two products want different archive shapes. Run these at the repository root (the folder that contains both `README.md` and the inner `faze600` directory).
 
+Ready-made v2.1 archives: [dist/faze600-claude.zip](dist/faze600-claude.zip) (the path inside is `faze600/SKILL.md`) and [dist/faze600-gemini.zip](dist/faze600-gemini.zip) (`SKILL.md` at the top). The commands below rebuild them.
+
 Claude wants the folder wrapped around the file, so the path inside the zip is `faze600/SKILL.md`:
 
 ```bash
@@ -670,7 +701,7 @@ If you cannot find a slash command, describe the situation in plain language. Wh
 
 <a id="tensions"></a>
 
-## The 12 tensions
+## The 16 tensions
 
 When two volumes conflict, choose with this table instead of quoting both and stopping. The sample rule numbers live in the matrix inside [SKILL.md](faze600/SKILL.md).
 
@@ -688,6 +719,10 @@ When two volumes conflict, choose with this table instead of quoting both and st
 | 10 | Holding the plan vs. quitting in time | Anchor the direction to the end state. Leave the path the moment the premise fails |
 | 11 | This step vs. the long horizon | Choose with the long end in mind. Execute only the step in front of you |
 | 12 | Staying out of debt vs. leverage and favors | No consumer debt. In business, prefer equity. Treat money with family and friends as money you can write off |
+| 13 | Discount to keep the client vs. hold the floor price | Compute the walk-away price first. Above it, add measurable value. Below it, trade scope, terms, or term length |
+| 14 | Obey the boss vs. hold your ground | Support the direction in public. Write ownership, the transition, and the scorecard as conditions |
+| 15 | Stay out of factions vs. fight for the team | Fight only for something that can be written as a rule, through a formal channel, with no alliance |
+| 16 | Cut quickly vs. do not do to others what you would not accept | Whether to act follows the numbers and the law. How to act is early, in writing, with lawful compensation and a way to save face |
 
 <a id="books"></a>
 
@@ -735,13 +770,24 @@ Put the "minimum-resistance actions" on today's list. After you do them, start a
 
 The tone is plain and direct, because the instruction file asks for that. It is not a verdict on you. You choose which line to use today. If a sentence is too harsh, reply with the fact you disagree with and ask for a rewrite from that fact.
 
+<a id="tests"></a>
+
+## Test results
+
+These are simulated tests. The person who wrote the questions also played the model and then graded the answers. They were not run on ChatGPT, Gemini, Claude, Grok, or the Chinese apps. The scores are likely generous. They show which failures this version was revised to address. The write-ups are [the 10-question test](docs/general-test-10-questions.md) and [the 30-case stress test](docs/stress-test-30-cases.md).
+
+- 10-question test: average **4.60/5**.
+- 30-case test, scored on v2.0: average **2.80/5**. By category, A 2.75, B 2.86, C 3.00, D 2.57.
+- The lowest 3 cases, rerun on v2.1: A07 from 1 to 4, C04 from 1 to 3, D03 from 1 to 4.
+- Citation check on the final drafts: **0** failures.
+
 <a id="faq"></a>
 
 ## FAQ
 
 ### The file is too long to paste
 
-Upload it. About 13,000 characters is enough for many input boxes to cut the text. After a cut, the model invents rules from the half it never saw.
+Upload it. About 21,000 characters is enough for many input boxes to cut the text. After a cut, the model invents rules from the half it never saw.
 
 1. Use "+" in the chat or the project and upload `SKILL.md`.
 2. If the site refuses `.md`, make a copy and change only the file name to `SKILL.txt`.
@@ -773,9 +819,9 @@ That block says: stop. Answer only in Mode A from SKILL.md: conclusion; triggere
 
 The 682 rule titles come from Richard Templar's Rules series. The Chinese edition is collected as 《极简人生法则》, in six volumes: 《极简生活法则》, 《极简工作法则》, 《极简管理法则》, 《极简父母法则》, 《财富的理想国》, and 《破茧法则》. All rights in the original works remain with the author and the publishers. This repository includes the titles so they can be checked and practiced. It is not an authorized edition, and it is not a substitute for the books. Buying the books is recommended, so you can read the full arguments.
 
-The [MIT license](LICENSE) covers only the original parts of this repository: the skill structure and coaching procedure, the 12-tension matrix, and this documentation. MIT does not cover the book content. Treat the material as a non-commercial study aid.
+The [MIT license](LICENSE) covers only the original parts of this repository: the skill structure and coaching procedure, the arbitration matrix, and this documentation. MIT does not cover the book content. Treat the material as a non-commercial study aid.
 
-This material is a thinking tool. It cannot replace professional mental-health care. In severe distress, or if there is a risk of harm, contact local emergency services or a professional. [findahelpline.com](https://findahelpline.com) lists helplines for many countries and regions.
+This material is a thinking tool. It cannot replace counseling, medical care, legal advice, or financial advice. In severe distress, self-harm, or any risk of harm, contact a person and a professional first. In mainland China: national psychological hotline 12356; Shanghai 962525; Hope 24 hotline 400-161-9995; Beijing Crisis Research and Intervention Center 010-82951332. Emergencies: 120 or 110. [findahelpline.com](https://findahelpline.com) lists helplines elsewhere.
 
 <a id="star"></a>
 
