@@ -1,6 +1,9 @@
 # faze600 技能测试报告（10 题）
 
-测试对象：`/workspace/templar/faze600-skill-source.md`（version 2.0，30,334 字节，与已发布 SKILL.md 一致）  
+> 本报告测的是现在所称的 v1.0，不是正式 2.0。
+
+
+测试对象：`/workspace/templar/faze600-skill-source.md`（现称 v1.0。当时 frontmatter 写成 version 2.0，30,334 字节）  
 测试日期：2026-12-06（新加坡时间）
 
 **方法说明（先读这段）**：这是"模拟测试"——由我（Grok Bot）把 SKILL.md 当作系统提示词，自己扮演被测模型作答，并不是把它丢给 GPT / Gemini / 豆包 / DeepSeek 真实跑出来的结果。所以：①引用准确率偏高是因为我能看到全文，真实模型（尤其弱模型）会更差；②打分是出题人兼答题人自评，会偏乐观，仅供参考；③"弱模型易漂移处"是根据 SKILL.md 文本和我第一稿的实际失误推断的，不是实测。

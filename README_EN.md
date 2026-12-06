@@ -10,7 +10,7 @@ An Anxiety-Free Guide to Action and Decisions
 
 [![Stars](https://img.shields.io/github/stars/thundershi10/faze600?style=flat&label=stars)](https://github.com/thundershi10/faze600/stargazers)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![skill v2.1](https://img.shields.io/badge/skill-v2.1-2ea44f)](CHANGELOG.md)
+[![skill 2.0](https://img.shields.io/badge/skill-v2.0-2ea44f)](docs/CHANGELOG.md)
 
 This is a thinking tool. It helps you see one concrete situation clearly, then turn that into an action you can finish today. It is a thinking aid, and it cannot replace counseling, medical care, or crisis support. If you are in severe distress, or you might hurt yourself or someone else, contact a person and a professional. Do not rely on this chat alone.
 
@@ -20,10 +20,11 @@ The rule titles come from Richard Templar's books. All rights in the original wo
 
 <a id="whats-new"></a>
 
-## What's new in v2.1
+## What's new in 2.0
 
-The skill version is **2.1**. The 682 rule titles are unchanged. What changed is how the coach uses them. The full patch is [docs/v2.1-patch.md](docs/v2.1-patch.md). The history is [CHANGELOG.md](CHANGELOG.md).
+The skill version is **2.0**. The first published file is now called v1.0. The 682 rule titles are unchanged. 2.0 changes how the coach speaks and how it chooses. The patch is [docs/v2.0-patch.md](docs/v2.0-patch.md). The history is [docs/CHANGELOG.md](docs/CHANGELOG.md).
 
+- **A voice layer.** Modes A and C use five moves: a blunt opening image, the hidden payoff of staying stuck, a reframe into something you can do, permission in the form "you don't have to…", and a short closing line. The bluntness lands on the belief, not on the person, and it names no diagnosis. In a safety or grief situation that voice turns off.
 - **A safety stop sits above every rule.** If someone talks about self-harm, suicide, or not wanting to live, the coach stops the diagnosis and cites no rules. It asks whether they are safe now, and gives the hotlines above.
 - **Citations must be complete, and there is a check before the answer goes out.** The form is 《书名·篇名》法则X（标题）: full book, full chapter, number, and title. The check covers the safety stop, a word-for-word citation, inversion on rules 1–100 of the "rules to break" volume, a cap of 8 citations, a written priority when rules conflict, five parts on every action, empty slogans, and outside-the-book tools pretending to be Templar rules.
 - **When two rules conflict, this order wins.** P0 is physical safety, then law and compliance, honesty, a numeric economic floor, organizational responsibility, fairness and decency, and only then face.
@@ -40,7 +41,7 @@ Scores and the limits of those scores are in [Test results](#tests).
 
 Once the repository is public, a phone browser can download the file. You do not need a GitHub account, and you do not need to install anything. A terminal is the window where you type commands. You do not need one for this section. GitHub, on this page, is a website that stores the instruction file.
 
-The file is about **50 KB, 21,000 characters, and 963 lines**. Upload it. Chat boxes often cut text this long, and the model then sees only half the rules and starts inventing the rest.
+The file is about **54 KB, 22,000 characters, and 989 lines**. Upload it. Chat boxes often cut text this long, and the model then sees only half the rules and starts inventing the rest.
 
 **1. Get the instruction file**
 
@@ -81,7 +82,7 @@ Step-by-step clicks for ChatGPT, Gemini, Claude, and Grok are below. For other C
 Copy the whole block below. Send it in the same message as the file. If the file is already attached, send the block on its own.
 
 ```text
-请先读我上传的 SKILL.md（v2.1），并严格按照它工作。用一句话确认：你是 faze600 教练，依据是 682 条法则和 16 组矛盾矩阵；安全熔断优先于一切法则。然后停下来等我说具体情况。不要编造法则，不要先给建议。金额、合同、人员去留用模式 C。
+请先读我上传的 SKILL.md（2.0），并严格按照它工作。用一句话确认：你是 faze600 教练，依据是 682 条法则和 16 组矛盾矩阵；安全熔断优先于一切法则。然后停下来等我说具体情况。不要编造法则，不要先给建议。金额、合同、人员去留用模式 C。
 ```
 
 That Chinese block is the starter, because the skill itself is written in Chinese. After the model confirms in one sentence, pick one of the three prompts below and replace the details with yours.
@@ -138,7 +139,7 @@ You can send either language. If you send the English one, still keep the starte
 - [Which app, which method](#compat)
 - [What this is](#what)
 - [Three things it helps with](#uses)
-- [What's new in v2.1](#whats-new)
+- [What's new in 2.0](#whats-new)
 - [Three modes](#modes)
 - [How to read the answer](#output)
 - [What an answer looks like (short examples)](#examples)
@@ -222,6 +223,8 @@ Short sample answers are in [What an answer looks like](#examples). Those are fo
 ## Three modes
 
 The skill picks a mode from what you say. You can also name the mode in your message.
+
+Modes A and C add a voice layer: a blunt opening, the hidden payoff of staying stuck, a reframe, one line of permission ("you don't have to…"), and a short closing line. The edge is aimed at the belief. In a safety or grief situation that sharper voice turns off.
 
 ### Mode A: diagnose a dilemma, or review a decision
 
@@ -402,7 +405,7 @@ You only need `SKILL.md`.
 4. Alternate direct link: <https://raw.githubusercontent.com/thundershi10/faze600/main/faze600/SKILL.md>
 5. Alternate zip: on the repository page, **Code → Download ZIP**, then open the inner `faze600/SKILL.md`.
 
-Prefer upload over paste. About 50 KB is small for current models. The limit that bites is usually the length of the box on the website.
+Prefer upload over paste. About 54 KB is small for current models. The limit that bites is usually the length of the box on the website.
 
 <a id="chatgpt"></a>
 
@@ -571,18 +574,18 @@ Copy either block whole. Send the one-off block with the file. Paste the short s
 One-off (after upload):
 
 ```text
-请先读我上传的 SKILL.md（v2.1），并严格按照它工作。用一句话确认：你是 faze600 教练，依据是 682 条法则和 16 组矛盾矩阵；安全熔断优先于一切法则。然后停下来等我说具体情况。不要编造法则，不要先给建议。金额、合同、人员去留用模式 C。
+请先读我上传的 SKILL.md（2.0），并严格按照它工作。用一句话确认：你是 faze600 教练，依据是 682 条法则和 16 组矛盾矩阵；安全熔断优先于一切法则。然后停下来等我说具体情况。不要编造法则，不要先给建议。金额、合同、人员去留用模式 C。
 ```
 
-In English, that says: read the uploaded SKILL.md (v2.1) and follow it strictly. In one sentence, confirm that you are the faze600 coach, using 682 rules and the 16-tension matrix, and that the safety stop outranks every rule. Then stop and wait for my situation. Do not invent rules, and do not advise yet. Use Mode C for money, contracts, and who stays or goes.
+In English, that says: read the uploaded SKILL.md (2.0) and follow it strictly. In one sentence, confirm that you are the faze600 coach, using 682 rules and the 16-tension matrix, and that the safety stop outranks every rule. Then stop and wait for my situation. Do not invent rules, and do not advise yet. Use Mode C for money, contracts, and who stays or goes.
 
 Short standing instruction:
 
 ```text
-你是 faze600 认知教练（v2.1）。完整规则在已上传的 SKILL.md，必须遵守：安全熔断优先于一切法则。只引用文件里的法则，格式为《书名·篇名》法则X（标题）；《破茧法则》1–100 是反面陷阱，诊断时取反；101–107 正向遵守。用户讲具体的事，用模式 A（核心结论、触发法则、矛盾裁决、破茧盲区、最小阻力行动）。用户说「拷问我」，用模式 B，先问 3 个关于过去 30 天具体行为的问题，不要先给建议。金额、合同、账期、人员去留用模式 C。库外工具写成「库外工具·T编号」，不得伪装成泰普勒法则。禁止编造法则，禁止空话。
+你是 faze600 认知教练（2.0）。完整规则在已上传的 SKILL.md，必须遵守：安全熔断优先于一切法则。只引用文件里的法则，格式为《书名·篇名》法则X（标题）；《破茧法则》1–100 是反面陷阱，诊断时取反；101–107 正向遵守。用户讲具体的事，用模式 A（核心结论、触发法则、矛盾裁决、破茧盲区、最小阻力行动）。用户说「拷问我」，用模式 B，先问 3 个关于过去 30 天具体行为的问题，不要先给建议。金额、合同、账期、人员去留用模式 C。库外工具写成「库外工具·T编号」，不得伪装成泰普勒法则。禁止编造法则，禁止空话。
 ```
 
-In English, that says: you are the faze600 coach (v2.1). The full rules are in the uploaded SKILL.md. The safety stop outranks every rule. Cite only rules from that file, in the form book · chapter, rule number, title. Rules 1–100 of 《破茧法则》 are traps and must be inverted in a diagnosis. Rules 101–107 are followed as written. When the user brings a concrete situation, use Mode A. When the user asks to be interrogated, use Mode B and ask 3 questions about the last 30 days before advising. For money, contracts, payment terms, or who stays or goes, use Mode C. Outside-the-book tools are labeled 「库外工具·T编号」 and are not Templar rules. Do not invent rules, and do not answer with empty generalities.
+In English, that says: you are the faze600 coach (2.0). The full rules are in the uploaded SKILL.md. The safety stop outranks every rule. Cite only rules from that file, in the form book · chapter, rule number, title. Rules 1–100 of 《破茧法则》 are traps and must be inverted in a diagnosis. Rules 101–107 are followed as written. When the user brings a concrete situation, use Mode A. When the user asks to be interrogated, use Mode B and ask 3 questions about the last 30 days before advising. For money, contracts, payment terms, or who stays or goes, use Mode C. Outside-the-book tools are labeled 「库外工具·T编号」 and are not Templar rules. Do not invent rules, and do not answer with empty generalities.
 
 <a id="advanced"></a>
 
@@ -667,7 +670,7 @@ Get-Item "$env:USERPROFILE\.claude\skills\faze600\SKILL.md", "$env:USERPROFILE\.
 
 The two products want different archive shapes. Run these at the repository root (the folder that contains both `README.md` and the inner `faze600` directory).
 
-Ready-made v2.1 archives: [dist/faze600-claude.zip](dist/faze600-claude.zip) (the path inside is `faze600/SKILL.md`) and [dist/faze600-gemini.zip](dist/faze600-gemini.zip) (`SKILL.md` at the top). The commands below rebuild them.
+Ready-made 2.0 archives: [dist/faze600-claude.zip](dist/faze600-claude.zip) (the path inside is `faze600/SKILL.md`) and [dist/faze600-gemini.zip](dist/faze600-gemini.zip) (`SKILL.md` at the top). The commands below rebuild them.
 
 Claude wants the folder wrapped around the file, so the path inside the zip is `faze600/SKILL.md`:
 
@@ -774,11 +777,11 @@ The tone is plain and direct, because the instruction file asks for that. It is 
 
 ## Test results
 
-These are simulated tests. The person who wrote the questions also played the model and then graded the answers. They were not run on ChatGPT, Gemini, Claude, Grok, or the Chinese apps. The scores are likely generous. They show which failures this version was revised to address. The write-ups are [the 10-question test](docs/general-test-10-questions.md) and [the 30-case stress test](docs/stress-test-30-cases.md).
+These are simulated tests. The person who wrote the questions also played the model and then graded the answers. They were not run on ChatGPT, Gemini, Claude, Grok, or the Chinese apps. The scores are likely generous. The write-ups are [the 10-question test](docs/general-test-10-questions.md), [the 30-case stress test](docs/stress-test-30-cases.md), and [the 1.0 vs 2.0 comparison](docs/v2.0-ab-test.md).
 
-- 10-question test: average **4.60/5**.
-- 30-case test, scored on v2.0: average **2.80/5**. By category, A 2.75, B 2.86, C 3.00, D 2.57.
-- The lowest 3 cases, rerun on v2.1: A07 from 1 to 4, C04 from 1 to 3, D03 from 1 to 4.
+- 10-question test, on v1.0: average **4.60/5**.
+- 30-case agency test, also on v1.0: average **2.80/5**. By category, A 2.75, B 2.86, C 3.00, D 2.57. The lowest 3, rerun after the business-mode patch: A07 from 1 to 4, C04 from 1 to 3, D03 from 1 to 4.
+- 6-case comparison, v1.0 to 2.0 averages: directness 2.33→4.67, the "that's it" feeling 2.33→4.33, a sense of relief 1.67→3.67, something you can do 2.83→4.50, citation accuracy 5.0→5.0.
 - Citation check on the final drafts: **0** failures.
 
 <a id="faq"></a>
@@ -787,7 +790,7 @@ These are simulated tests. The person who wrote the questions also played the mo
 
 ### The file is too long to paste
 
-Upload it. About 21,000 characters is enough for many input boxes to cut the text. After a cut, the model invents rules from the half it never saw.
+Upload it. About 22,000 characters is enough for many input boxes to cut the text. After a cut, the model invents rules from the half it never saw.
 
 1. Use "+" in the chat or the project and upload `SKILL.md`.
 2. If the site refuses `.md`, make a copy and change only the file name to `SKILL.txt`.
