@@ -118,8 +118,13 @@ def main():
         if kind == "kaowen":
             if text.count("？") != 3:
                 problems.append(f"questions={text.count('？')}")
-            if "？" in text and text.find("？") < 12:
-                problems.append("questions_only")
+            opening = []
+            for ln in body_lines:
+                if "？" in ln or "?" in ln:
+                    break
+                opening.append(ln)
+            if cjk_len("".join(opening)) < 8:
+                problems.append("no_opening")
             if "建议卡" in text or "你可以不" in text:
                 problems.append("concluded")
             if "三十" not in text and "30" not in text:
