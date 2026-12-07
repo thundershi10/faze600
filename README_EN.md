@@ -10,7 +10,7 @@ An Anxiety-Free Guide to Action and Decisions
 
 [![Stars](https://img.shields.io/github/stars/thundershi10/faze600?style=flat&label=stars)](https://github.com/thundershi10/faze600/stargazers)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![skill 2.0](https://img.shields.io/badge/skill-v2.0-2ea44f)](docs/CHANGELOG.md)
+[![skill 3.1](https://img.shields.io/badge/skill-v3.1-2ea44f)](docs/CHANGELOG.md)
 
 This is a thinking tool. It helps you see one concrete situation clearly, then turn that into an action you can finish today. It is a thinking aid, and it cannot replace counseling, medical care, or crisis support. If you are in severe distress, or you might hurt yourself or someone else, contact a person and a professional. Do not rely on this chat alone.
 
@@ -20,13 +20,13 @@ The rule titles come from Richard Templar's books. All rights in the original wo
 
 <a id="whats-new"></a>
 
-## What's new in 3.0
+## What's new in 3.1
 
-The skill version is **3.0**. The first published file is now called v1.0. The 682 rule titles are unchanged. A citation is still “法则：” plus the title, with （要打破） on trap rules.
+The skill version is **3.1**. The first published file is now called v1.0. The 682 rule titles are unchanged. A citation is still “法则：” plus the title, with （要打破） on trap rules.
 
-3.0 separates the runtime rules from the library. The coach opens one file under `faze600/references/` when the situation needs it. A simple question gets a few sentences. A missing fact produces one question that would change the next step. A heavier recommendation ends with a card you can paste back later. History: [docs/CHANGELOG.md](docs/CHANGELOG.md).
+3.1 keeps the 3.0 split: runtime rules in `SKILL.md`, titles in `references/`. Life, emotion, post-mortems, interrogation, and decisions load the voice layer by default. The answer opens on a concrete scene, names what staying stuck is buying, turns it into something to do today, gives two or three timed actions, offers permission, and closes in 20 characters or fewer. A concept question runs about 150 to 350 Chinese characters, with one misreading and one action today. A missing fact is answered on both branches before the one question. History: [docs/CHANGELOG.md](docs/CHANGELOG.md).
 
-- **A voice layer.** Modes A and C use five moves: a blunt opening image, the hidden payoff of staying stuck, a reframe into something you can do, permission in the form "you don't have to…", and a short closing line. The bluntness lands on the belief, not on the person, and it names no diagnosis. In a safety or grief situation that voice turns off.
+- **A voice layer.** Life, emotion, career anxiety, post-mortems, and decisions use it by default: a blunt opening image, the hidden payoff, a reframe, permission, and a short closing line. The bluntness lands on the belief. Safety and acute grief turn it off.
 - **A safety stop sits above every rule.** If someone talks about self-harm, suicide, or not wanting to live, the coach stops the diagnosis and cites no rules. It asks whether they are safe now, and gives the hotlines above.
 - **What you see is the title.** The form is 法则： plus the title, word for word from the 682. Trap rules from the first 100 of the "rules to break" volume add （要打破）. Book, chapter, and number stay off the page unless you ask where it comes from.
 - **When two rules conflict, this order wins.** P0 is physical safety, then law and compliance, honesty, a numeric economic floor, organizational responsibility, fairness and decency, and only then face.
@@ -73,9 +73,9 @@ faze600-main/
 
 **2. Upload it to the AI you already use**
 
-Start a new chat. Click the "+" or the paperclip next to the message box. The icon changes by app. Common labels are "Add file", "Attach", and "Upload". Choose `SKILL.md`.
+Start a new chat. Click the "+" or the paperclip next to the message box. The icon changes by app. Common labels are "Add file", "Attach", and "Upload". Choose `SKILL.md`, then every file inside `references/`. The instruction file alone is not enough: the 682 titles are in `references/`.
 
-If the site refuses a `.md` file, rename a copy to `SKILL.txt`. Change only the file name, not the words inside.
+If the site refuses a `.md` file, rename copies to `.txt`. Change only the file names, not the words inside. If the box accepts only one extra file, upload `faze600-references.md` from the [ChatGPT kit](dist/faze600-chatgpt.zip) or the [Doubao kit](dist/faze600-doubao.zip) together with `faze600-SKILL.md`.
 
 Step-by-step clicks for ChatGPT, Gemini, Claude, and Grok are below. For other Chinese apps, see [Doubao, Kimi, and others](#other-apps).
 
@@ -84,7 +84,7 @@ Step-by-step clicks for ChatGPT, Gemini, Claude, and Grok are below. For other C
 Copy the whole block below. Send it in the same message as the file. If the file is already attached, send the block on its own.
 
 ```text
-请先读我上传的 SKILL.md（3.0）和 references 里的文件，并严格按照它工作。用一句话确认：你是 faze600 教练；安全熔断优先；简单问题用几句话回答；标题只写「法则：标题」。然后停下来等我说具体情况。不要编造法则，不要先给建议。
+请先读我上传的 SKILL.md（3.1）和 references 里的文件，并严格按照它工作。用一句话确认：你是 faze600 教练；安全熔断优先；每答都有一个重新定义和一件今天的事；标题只写「法则：标题」。然后停下来等我说具体情况。不要编造法则，不要先给建议。
 ```
 
 That Chinese block is the starter, because the skill itself is written in Chinese. After the model confirms in one sentence, pick one of the three prompts below and replace the details with yours.
@@ -141,7 +141,7 @@ You can send either language. If you send the English one, still keep the starte
 - [Which app, which method](#compat)
 - [What this is](#what)
 - [Three things it helps with](#uses)
-- [What's new in 3.0](#whats-new)
+- [What's new in 3.1](#whats-new)
 - [Three modes](#modes)
 - [How to read the answer](#output)
 - [What an answer looks like (short examples)](#examples)
@@ -420,7 +420,7 @@ Site: [chatgpt.com](https://chatgpt.com). Official project help: [Projects in Ch
 1. Open [chatgpt.com](https://chatgpt.com) and sign in.
 2. Start a new chat.
 3. Click "+" or the paperclip beside the box. A common label is Add file or Attach.
-4. Choose `SKILL.md`. If the site refuses that extension, rename a copy to `SKILL.txt` and choose that.
+4. Choose `SKILL.md` and every file in `references/`. If the site refuses `.md`, rename the copies to `.txt`. If the box accepts only one extra file, upload `faze600-SKILL.md` and the combined `faze600-references.md` from the kit instead.
 5. In the same message, paste the "one-off" block from [Starter](#starter), and send.
 6. Wait for the one-sentence confirmation, then send one of the [first three prompts](#try-these).
 
@@ -432,7 +432,7 @@ The official flow is: in the sidebar, hover Projects and click "+" for a new pro
 2. Create a project named `极简人生法则600`.
 3. Open the project, open the more-options control (often "•••") in the upper right, and find **Instructions** in project settings. Some versions put the instruction field on the project page itself.
 4. Paste the [short standing instruction](#starter) and save. That box is for the short text. Leave the full file to the upload.
-5. Upload `SKILL.md` (or `SKILL.txt`) on the project. OpenAI's help says a free account can hold about 5 files per project. You need 1.
+5. Upload the instructions and the titles onto the project. OpenAI's help says a free account can hold about 5 files per project, which is not enough for the 11 files in `references/`. Use the two files in the [ChatGPT kit](dist/faze600-chatgpt.zip): `faze600-SKILL.md` and the combined `faze600-references.md`. When the project accepts more files, upload the separate files in `references/`.
 6. From then on, start new chats inside this project. A normal chat outside it cannot see the file.
 
 ### ChatGPT: a custom GPT (retiring)
@@ -457,7 +457,7 @@ On personal Google accounts, Gems have been moving to Skills since November 2026
 
 1. Open [gemini.google.com](https://gemini.google.com) and sign in.
 2. Start a new chat.
-3. Click "+" on the message box and upload `SKILL.md`. If `.md` is refused, use `SKILL.txt`.
+3. Click "+" on the message box and upload `SKILL.md` plus every file in `references/`. If `.md` is refused, rename the copies to `.txt`. If the box accepts only one extra file, upload the combined `faze600-references.md` from the kit.
 4. Send the "one-off" block from [Starter](#starter).
 5. After the confirmation, ask your question.
 
@@ -479,7 +479,7 @@ If the site rejects the name, leave the file unchanged and use the one-off uploa
 1. Open [gemini.google.com](https://gemini.google.com).
 2. Find **Gems**, often in the sidebar or under Settings. Some accounts need More first. If Gems are read-only, you cannot create one. Use Skills above.
 3. Click **New Gem**. Name it `极简人生法则600`. Paste the [short standing instruction](#starter) into the instructions. That field has a length limit and will not hold the full file.
-4. Under **Knowledge**, click **Add files** and upload `SKILL.md`. You may need to scroll to find Knowledge.
+4. Under **Knowledge**, click **Add files** and upload `SKILL.md` plus every file in `references/`. You may need to scroll to find Knowledge. If the file cap is too small, upload the combined `faze600-references.md`.
 5. Click **Save**. Next time, open this Gem before you ask.
 
 <a id="claude"></a>
@@ -492,7 +492,7 @@ Site: [claude.ai](https://claude.ai). Project help: [How to create and manage pr
 
 1. Open [claude.ai](https://claude.ai) and sign in.
 2. Start a new chat.
-3. Click "+" or the paperclip and upload `SKILL.md`. If `.md` is refused, use `SKILL.txt`.
+3. Click "+" or the paperclip and upload `SKILL.md` plus every file in `references/`. If `.md` is refused, rename the copies to `.txt`. If the box accepts only one extra file, upload the combined `faze600-references.md`.
 4. Send the [starter](#starter).
 5. After the confirmation, ask.
 
@@ -500,7 +500,7 @@ Site: [claude.ai](https://claude.ai). Project help: [How to create and manage pr
 
 1. Click **Projects** on the left, or open [claude.ai/projects](https://claude.ai/projects).
 2. Click **New Project**. Name it `极简人生法则600`. The help article says Claude does not receive the project name and description themselves, so the rules have to live in the two places below.
-3. In project knowledge, click "+" and upload `SKILL.md`. Knowledge is often on the right side of the project page. If a redesign moves it, use the area that accepts a file upload.
+3. In project knowledge, click "+" and upload `SKILL.md` plus every file in `references/`. Knowledge is often on the right side of the project page. If a redesign moves it, use the area that accepts a file upload. If the file cap is too small, upload the combined `faze600-references.md`.
 4. Click **Set project instructions**, paste the [short standing instruction](#starter), and save.
 5. Start new chats inside this project. Chats outside it cannot see the file.
 6. Free accounts can create a limited number of projects (the help article says a maximum of five). On a team or enterprise account, if you see both a new project type and a classic one, pick the one that accepts files and instructions.
@@ -530,7 +530,7 @@ The project page is [grok.com/project](https://grok.com/project). Public xAI pag
 
 1. Open [grok.com](https://grok.com) and sign in.
 2. Start a new chat.
-3. Click "+" beside the box, choose `SKILL.md`, or drag the file into the window.
+3. Click "+" beside the box and choose `SKILL.md` plus every file in `references/`, or drag those files into the window. If the box accepts only one extra file, upload the combined `faze600-references.md`.
 4. Send the [starter](#starter).
 5. After the confirmation, ask.
 
@@ -539,7 +539,7 @@ The project page is [grok.com/project](https://grok.com/project). Public xAI pag
 1. Open [grok.com/project](https://grok.com/project), or find **Projects** in the sidebar. Some versions put it under Library. Some call it Workspaces.
 2. Create a project named `极简人生法则600`.
 3. Find that project's instructions (the label and the position vary) and paste the [short standing instruction](#starter).
-4. Upload `SKILL.md` onto the project.
+4. Upload `SKILL.md` and `references/` onto the project. If the file cap is too small, upload the combined `faze600-references.md`.
 5. Start later chats from inside the project. A chat outside it does not pick up these files on its own.
 6. If profile settings also have Custom instructions, that field is a short preference for every chat. It will not hold the full file. Keep the full text on the project.
 7. If you cannot find a project control, upload with "+" each time. You can still ask today.
@@ -548,12 +548,12 @@ The project page is [grok.com/project](https://grok.com/project). Public xAI pag
 
 ## Doubao, Kimi, and others
 
-Doubao kit: [dist/faze600-doubao.zip](dist/faze600-doubao.zip). It has the name, intro, opening line, a short persona (922 characters) and a longer optional one, plus `faze600-SKILL.md` and a `.txt` copy. The steps are in `安装说明.md` inside the zip. DeepSeek, Kimi, Tongyi Qianwen, and Yuanbao can reuse the "upload the file in a chat" path from that note.
+Doubao kit: [dist/faze600-doubao.zip](dist/faze600-doubao.zip). It has the name, intro, opening line, a short persona (984 characters) and a longer optional one, plus `faze600-SKILL.md` and a `.txt` copy. The steps are in `安装说明.md` inside the zip. DeepSeek, Kimi, Tongyi Qianwen, and Yuanbao can reuse the "upload the file in a chat" path from that note.
 
 These products do not share one set of buttons. The shared path is three steps. Then use the table to see whether an agent builder exists.
 
 1. Open a site from the table, sign in, and start a new chat.
-2. Click "+", the paperclip, or "upload file", and choose `SKILL.md`. If `.md` is refused, rename a copy to `SKILL.txt`. If upload does not exist at all, see [The file is too long to paste](#faq).
+2. Click "+", the paperclip, or "upload file", and choose `SKILL.md` plus every file in `references/`. If `.md` is refused, rename the copies to `.txt`. If the box accepts only one extra file, upload the combined `faze600-references.md`. If upload does not exist at all, see [The file is too long to paste](#faq).
 3. Send the [starter](#starter). After the confirmation, describe one concrete situation.
 
 For a permanent setup, look for "智能体" (agent), "创建智能体" (create an agent), or "助手" (assistant). Name it `极简人生法则600`, paste the [short standing instruction](#starter) into the persona or instructions, and upload `SKILL.md` as knowledge. If those words are not on the page, upload each time. You do not need to hunt through every menu.
@@ -576,18 +576,18 @@ Copy either block whole. Send the one-off block with the file. Paste the short s
 One-off (after upload):
 
 ```text
-请先读我上传的 SKILL.md（3.0）和 references 里的文件，并严格按照它工作。用一句话确认：你是 faze600 教练；安全熔断优先；简单问题用几句话回答；标题只写「法则：标题」。然后停下来等我说具体情况。不要编造法则，不要先给建议。
+请先读我上传的 SKILL.md（3.1）和 references 里的文件，并严格按照它工作。用一句话确认：你是 faze600 教练；安全熔断优先；每答都有一个重新定义和一件今天的事；标题只写「法则：标题」。然后停下来等我说具体情况。不要编造法则，不要先给建议。
 ```
 
-In English, that says: read the uploaded SKILL.md (3.0) and the references, and follow them. In one sentence, confirm that you are the faze600 coach, that the safety stop comes first, that a simple question gets a few sentences, and that a title is shown as 法则： plus the title. Then wait. Do not invent rules, and do not advise yet.
+In English, that says: read the uploaded SKILL.md (3.1) and the references, and follow them. In one sentence, confirm that you are the faze600 coach, that the safety stop comes first, that every answer has a reframe and one thing to do today, and that a title is shown as 法则： plus the title. Then wait. Do not invent rules, and do not advise yet.
 
 Short standing instruction:
 
 ```text
-你是 faze600 认知教练（3.0）。运行规则在已上传的 SKILL.md，标题和索引在 references。安全熔断优先。简单问题两到四句，不要小标题。只会问一个会改变下一步的问题，并给一句临时判断。对用户只写「法则：标题」；破茧 1–100 加「（要打破）」并说明错在哪。不要主动写书名、篇名、编号。用户说「模式 C」就做商业深分析。库外工具写成「库外工具·T编号」。禁止编造法则，禁止空话。
+你是 faze600 认知教练（3.1）。运行规则在已上传的 SKILL.md，标题和索引在 references。安全熔断优先。生活、情绪、复盘和决定先给棒喝，再给今天能做的事，最后一句不超过 20 字。概念题大约 150 到 350 字。缺信息时先写如果 A、如果 B，再问一个问题。对用户只写「法则：标题」；破茧 1–100 加「（要打破）」并说明错在哪。不要主动写书名、篇名、编号。用户说「模式 C」就做商业深分析。库外工具写成「库外工具·T编号」。禁止编造法则，禁止空话。
 ```
 
-In English, that says: you are the faze600 coach (3.0). The runtime rules are in SKILL.md and the titles are in references. The safety stop comes first. A simple question is two to four sentences, with no headings. Ask only one question when the answer would change the next step, and give a provisional line with it. Show 法则： plus the title. Trap rules add （要打破）. If the user says Mode C, do the business analysis. Outside-the-book tools stay labeled 「库外工具·T编号」. Do not invent rules.
+In English, that says: you are the faze600 coach (3.1). The runtime rules are in SKILL.md and the titles are in references. The safety stop comes first. Life, emotion, and decisions open with a concrete scene and close in 20 characters or fewer, and include something to do today. A concept question is about 150 to 350 Chinese characters. If a fact is missing, write both branches before the one question. Show 法则： plus the title. Trap rules add （要打破）. If the user says Mode C, do the business analysis. Outside-the-book tools stay labeled 「库外工具·T编号」. Do not invent rules.
 
 <a id="advanced"></a>
 
@@ -672,7 +672,7 @@ Get-Item "$env:USERPROFILE\.claude\skills\faze600\SKILL.md", "$env:USERPROFILE\.
 
 The two products want different archive shapes. Run these at the repository root (the folder that contains both `README.md` and the inner `faze600` directory).
 
-Ready-made 2.0 archives: [dist/faze600-claude.zip](dist/faze600-claude.zip) (the path inside is `faze600/SKILL.md`) and [dist/faze600-gemini.zip](dist/faze600-gemini.zip) (`SKILL.md` at the top). The commands below rebuild them.
+Ready-made 3.1 archives: [dist/faze600-claude.zip](dist/faze600-claude.zip) (the paths inside are `faze600/SKILL.md` and `faze600/references/`) and [dist/faze600-gemini.zip](dist/faze600-gemini.zip) (`SKILL.md` and `references/` at the top). The commands below rebuild them.
 
 Claude wants the folder wrapped around the file, so the path inside the zip is `faze600/SKILL.md`:
 
@@ -687,12 +687,12 @@ Gemini wants `SKILL.md` at the top of the zip. It rejects the Claude archive, be
 
 ```bash
 cd faze600
-zip -r ../faze600-gemini.zip SKILL.md
+zip -r ../faze600-gemini.zip SKILL.md references
 cd ..
 unzip -l faze600-gemini.zip
 ```
 
-`cd faze600` enters the folder that holds the instruction file. `zip` writes the archive one level up, and the only entry is `SKILL.md`. `cd ..` returns to the repository root. `unzip -l` should list `SKILL.md` with no folder in front of it. You can also skip the zip and, in Gemini's upload window, select `SKILL.md` itself or select this folder.
+`cd faze600` enters the folder that holds the instruction file. `zip` writes the archive one level up, with `SKILL.md` and `references/` inside. `cd ..` returns to the repository root. `unzip -l` should list both, with no `faze600/` in front. You can also skip the zip and select this folder in Gemini's upload window. Selecting `SKILL.md` alone is not enough.
 
 ### How to start after install
 
@@ -794,7 +794,7 @@ These are simulated tests. The person who wrote the questions also played the mo
 
 Upload it. About 22,000 characters is enough for many input boxes to cut the text. After a cut, the model invents rules from the half it never saw.
 
-1. Use "+" in the chat or the project and upload `SKILL.md`.
+1. Use "+" in the chat or the project and upload `SKILL.md` plus every file in `references/`. If the box accepts only one extra file, upload the combined `faze600-references.md`.
 2. If the site refuses `.md`, make a copy and change only the file name to `SKILL.txt`.
 3. If this product cannot upload files at all: on the Raw page, copy the full text and send it in two messages. Start the first with "这是上半部分，先不要回答" (this is the first half, do not answer yet). Start the second with "这是下半部分。两段合在一起才是完整技能。请确认你看到的法则总数是 682，然后停下来。" (this is the second half; together they are the whole skill; confirm you see 682 rules, then stop).
 4. If you have a computer and you are willing to install a developer tool, use [Advanced install](#advanced) and you will not need to paste again.

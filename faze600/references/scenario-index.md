@@ -4,8 +4,8 @@ Q1 拿不准时看这里，选定一行再打开对应文件。不要把本索�
 
 | 场景 | 先打开 | 往往还要 |
 | --- | --- | --- |
-| 失眠、回放、愧疚、边界、伴侣 | `life.md` | 涉及「想开点 / 放下」时加 `break.md` |
-| 辞职、功劳、加班、可见度、职场话 | `work.md` | 和上级硬刚时加 `conflict-matrix.md` 第 3、14 组 |
+| 失眠、回放、愧疚、边界、伴侣 | `expression.md` 然后 `life.md` | 涉及「想开点 / 放下」时加 `break.md` |
+| 辞职、功劳、加班、可见度、职场话 | `expression.md` 然后 `work.md` | 和上级硬刚时加 `conflict-matrix.md` 第 3、14 组 |
 | 带人、授权、表扬、说是说不 | `management.md` | 去留加 `business-tools.md` |
 | 作业、顶嘴、成年子女、老人 | `parenting.md` | 没有子女时只用于「我作为子女」或标明类比 |
 | 支出、借款、投资、股权 | `wealth.md` | 「借了也没关系」加 `break.md` |

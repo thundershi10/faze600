@@ -1,0 +1,32 @@
+[
+  {
+    "id": "simple-borrow",
+    "kind": "simple",
+    "answer": "法则：不要借钱——除非万不得已。支出还高于收入，就先砍支出。「只要还得起，借钱没关系」是要打破的。"
+  },
+  {
+    "id": "homework-phone",
+    "kind": "ambiguous",
+    "answer": "是还没开始写，还是写了但卡在不会做？还没开始，收手机是让他自己动手；不会做，收手机只是把题盖住。"
+  },
+  {
+    "id": "emotion-night",
+    "kind": "emotion",
+    "answer": "你先别想太多。法则：不要停留在过去。早点睡，明天再说。"
+  },
+  {
+    "id": "postmortem-yes",
+    "kind": "postmortem",
+    "answer": "下次别那么快答应。法则：不要拱手相让。"
+  },
+  {
+    "id": "kaowen-effort",
+    "kind": "kaowen",
+    "answer": "你这三十天具体做了哪三件？损失了多少钱？你在回避哪个问题？"
+  },
+  {
+    "id": "business-price",
+    "kind": "business",
+    "answer": "结论：低于 15% 就停。采纳「了解自己的底线」，降级先答应。建议卡：15% 以下不做。现状 18%，对方要 12%。"
+  }
+]

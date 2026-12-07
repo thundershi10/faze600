@@ -10,7 +10,7 @@
 
 [![Stars](https://img.shields.io/github/stars/thundershi10/faze600?style=flat&label=stars)](https://github.com/thundershi10/faze600/stargazers)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![skill 2.0](https://img.shields.io/badge/skill-v2.0-2ea44f)](docs/CHANGELOG.md)
+[![skill 3.1](https://img.shields.io/badge/skill-v3.1-2ea44f)](docs/CHANGELOG.md)
 
 这是一个思考工具。它帮助你把一件具体的事看清楚，然后做成今天能完成的动作。它不能代替心理咨询、医疗或危机干预。如果你正在强烈的痛苦里，或者可能伤害自己或别人，请先联系人或专业机构，不要只靠这段对话。
 
@@ -20,13 +20,13 @@
 
 <a id="whats-new"></a>
 
-## 3.0
+## 3.1
 
-当前技能版本是 **3.0**。最初发布的那一版现称 v1.0。682 条法则标题没有改。给你看的引用仍是「法则：标题」，要打破的加「（要打破）」。
+当前技能版本是 **3.1**。最初发布的那一版现称 v1.0。682 条法则标题没有改。给你看的引用仍是「法则：标题」，要打破的加「（要打破）」。
 
-3.0 把运行规则和知识分开。教练只在用得上时打开 `faze600/references/` 里的某一册、问题索引或矩阵。简单问题用几句话回答。缺信息时只问一个会改变下一步的问题。复杂建议会留下一张建议卡，下次贴回来即可。变更记录在 [docs/CHANGELOG.md](docs/CHANGELOG.md)。
+3.1 沿用 3.0 的拆分：运行规则在 `SKILL.md`，标题在 `references/`。生活、情绪、复盘、拷问和决定会默认用表达层。开头是一句具体画面，然后点出你卡在这里换到了什么，把问题说成今天能做的事，给出两到三个带时间的行动，一句「你可以不……」，最后一句不超过 20 字的金句。概念题大约 150 到 350 字，里面有一个误读和一件今天的事。缺信息时先写两种做法，再问那一个问题。变更记录在 [docs/CHANGELOG.md](docs/CHANGELOG.md)。
 
-- **表达与疗愈层。** 复杂事项才用五个笔触：当头棒喝、点出隐性收益、把问题重新定义、一句「你可以不……」的许可、最后一句金句。只狠在信念上，不骂人、不贴病名。安全或哀伤的时候，这层大胆语气会关掉。简单问题不要这层。
+- **表达与疗愈层。** 生活、情绪、职业焦虑、复盘和决定默认使用：当头棒喝、隐性收益、重新定义、许可、金句。只狠在信念上。安全或哀伤时关掉。
 - **安全熔断放在全文最上面。** 出现自伤、自杀或「不想活」一类说法时，停止诊断，不引用法则。先问现在是否安全，并给出上面的热线。
 - **给你看的引用只有标题。** 格式是「法则：标题」。破茧里要打破的那 100 条写成「法则：标题（要打破）」。书名、篇名、编号不出现，除非你追问出处。标题必须和 682 条逐字一致。
 - **法则打架时按这个顺序。** P0 人身安全，然后是法律合规、诚信、能算出来的经济底线、组织权责、公平与体面，最后才是面子。
@@ -73,9 +73,9 @@ faze600-main/
 
 **2. 上传到你已经在用的 AI**
 
-新开一个对话。点输入框旁边的「＋」或回形针（图标会变，常见文字是「添加文件」「Attach」「上传」）。选中 `SKILL.md`。
+新开一个对话。点输入框旁边的「＋」或回形针（图标会变，常见文字是「添加文件」「Attach」「上传」）。选中 `SKILL.md`，再选中 `references/` 里面的每一个文件。只传说明书不够：682 条标题在 `references/` 里。
 
-网站若拒绝 `.md`，把副本改名为 `SKILL.txt`。只改文件名，不要改里面的字。
+网站若拒绝 `.md`，把这些副本改名为 `.txt`。只改文件名，不要改里面的字。一次只能再附一个文件时，改用安装包里的合订本 `faze600-references.md`，和 `faze600-SKILL.md` 一起传。合订本在 [ChatGPT 安装包](dist/faze600-chatgpt.zip) 和 [豆包安装包](dist/faze600-doubao.zip) 里。
 
 ChatGPT、Gemini、Claude、Grok 四家的逐步点击在下面。其他中文产品见 [豆包、Kimi 和其他](#other-apps)。
 
@@ -84,7 +84,7 @@ ChatGPT、Gemini、Claude、Grok 四家的逐步点击在下面。其他中文�
 把下面整段复制，和文件放在同一条消息里发送。若文件已经传上，就单独发这一段。
 
 ```text
-请先读我上传的 SKILL.md（3.0）和 references 里的文件，并严格按照它工作。用一句话确认：你是 faze600 教练；安全熔断优先；简单问题用几句话回答；标题只写「法则：标题」。然后停下来等我说具体情况。不要编造法则，不要先给建议。
+请先读我上传的 SKILL.md（3.1）和 references 里的文件，并严格按照它工作。用一句话确认：你是 faze600 教练；安全熔断优先；每答都有一个重新定义和一件今天的事；标题只写「法则：标题」。然后停下来等我说具体情况。不要编造法则，不要先给建议。
 ```
 
 它确认之后，从下面三句里挑一句，把内容换成你的事。
@@ -129,7 +129,7 @@ ChatGPT、Gemini、Claude、Grok 四家的逐步点击在下面。其他中文�
 - [哪一家、怎么用](#compat)
 - [它是什么](#what)
 - [三件它能帮上的事](#uses)
-- [3.0](#whats-new)
+- [3.1](#whats-new)
 - [三种工作方式](#modes)
 - [怎么读它的回答](#output)
 - [回答长什么样（缩写示例）](#examples)
@@ -374,7 +374,7 @@ faze600 是一份 AI 技能说明书。技能（skill）就是一个名为 `SKIL
 1. 打开 [chatgpt.com](https://chatgpt.com) 并登录。
 2. 新开一个对话。
 3. 点输入框旁的「＋」或回形针。常见文字是添加文件、Attach。
-4. 选中 `SKILL.md`。若网站不接受这个后缀，把副本改名为 `SKILL.txt` 再选。
+4. 选中 `SKILL.md`，再选中 `references/` 里的每一个文件。若网站不接受 `.md`，把副本改名为 `.txt` 再选。一次只能再附一个文件时，改传安装包里的 `faze600-SKILL.md` 和合订本 `faze600-references.md`。
 5. 在同一条消息里贴上 [开工口令](#starter) 里的「一次性」那段，发送。
 6. 等它用一句话确认角色，再发 [先试这三句](#try-these) 里的一句。
 
@@ -386,7 +386,7 @@ faze600 是一份 AI 技能说明书。技能（skill）就是一个名为 `SKIL
 2. 新建项目，名称填 `极简人生法则600`。
 3. 打开项目，点右上角更多选项（常见是「•••」），进入项目设置里的 **Instructions**。有的版本把指令直接放在项目页上。
 4. 粘贴 [长期短指令](#starter)，保存。这个框放不下全文，也不要尝试贴全文。
-5. 在项目里上传 `SKILL.md`（或 `SKILL.txt`）。OpenAI 的说明里，免费账号每个项目大约可以放 5 个文件，这里用 1 个就够。
+5. 在项目里上传说明书和标题。OpenAI 的说明里，免费账号每个项目大约可以放 5 个文件，装不下 `references/` 里的 11 份。用 [ChatGPT 安装包](dist/faze600-chatgpt.zip) 里的两份：`faze600-SKILL.md` 和合订本 `faze600-references.md`。文件数够的话，可以改传 `references/` 里的单份文件。
 6. 以后从这个项目里点新对话。项目外面的普通对话看不到这份文件。
 
 ### ChatGPT：自定义 GPT（即将停用）
@@ -411,7 +411,7 @@ OpenAI 的 [退休说明](https://help.openai.com/en/articles/20001519-custom-gp
 
 1. 打开 [gemini.google.com](https://gemini.google.com) 并登录。
 2. 新开一个对话。
-3. 点输入框的「＋」，上传 `SKILL.md`。拒绝 `.md` 时改用 `SKILL.txt`。
+3. 点输入框的「＋」，上传 `SKILL.md` 和 `references/` 里的每一个文件。拒绝 `.md` 时把副本改成 `.txt`。一次只能再附一个文件时，改传安装包里的合订本 `faze600-references.md`。
 4. 发送 [开工口令](#starter) 里的「一次性」那段。
 5. 确认后再问你的事。
 
@@ -433,7 +433,7 @@ OpenAI 的 [退休说明](https://help.openai.com/en/articles/20001519-custom-gp
 1. 打开 [gemini.google.com](https://gemini.google.com)。
 2. 找到 **Gems**。常见位置是侧边栏，或 Settings 里面。有的账号需要先点 More。若 Gems 已是只读，就不能新建，回到上面的 Skills。
 3. **New Gem**。名称填 `极简人生法则600`。指令栏粘贴 [长期短指令](#starter)。指令栏有字数上限，放不下全文。
-4. 在 **Knowledge** 里点 **Add files**，上传 `SKILL.md`。可能要往下滚动才看得到 Knowledge。
+4. 在 **Knowledge** 里点 **Add files**，上传 `SKILL.md` 和 `references/` 里的每一个文件。可能要往下滚动才看得到 Knowledge。文件数不够时，改传安装包里的合订本 `faze600-references.md`。
 5. **Save**。以后从这个 Gem 进入再提问。
 
 <a id="claude"></a>
@@ -446,7 +446,7 @@ OpenAI 的 [退休说明](https://help.openai.com/en/articles/20001519-custom-gp
 
 1. 打开 [claude.ai](https://claude.ai) 并登录。
 2. 新开一个对话。
-3. 点「＋」或回形针，上传 `SKILL.md`。不接受 `.md` 就用 `SKILL.txt`。
+3. 点「＋」或回形针，上传 `SKILL.md` 和 `references/` 里的每一个文件。不接受 `.md` 就把副本改成 `.txt`。一次只能再附一个文件时，改传合订本 `faze600-references.md`。
 4. 发送 [开工口令](#starter)。
 5. 确认后再提问。
 
@@ -454,7 +454,7 @@ OpenAI 的 [退休说明](https://help.openai.com/en/articles/20001519-custom-gp
 
 1. 左侧点 **Projects**，或打开 [claude.ai/projects](https://claude.ai/projects)。
 2. **New Project**。名称填 `极简人生法则600`。官方说明：项目名称和简介本身不会交给 Claude，所以规则要写在下面两处。
-3. 在项目知识库点「＋」，上传 `SKILL.md`。知识库常见位置在项目页右侧。改版后如果侧边变了，找「能上传文件」的那一块。
+3. 在项目知识库点「＋」，上传 `SKILL.md` 和 `references/` 里的每一个文件。知识库常见位置在项目页右侧。改版后如果侧边变了，找「能上传文件」的那一块。文件数不够时，改传合订本 `faze600-references.md`。
 4. 点 **Set project instructions**（设置项目指令），粘贴 [长期短指令](#starter)，保存。
 5. 在这个项目里面开新对话。项目外的对话看不到这些文件。
 6. 免费账号能创建的项目数量有限（官方文章写的是最多五个）。团队或企业账号若同时出现「新版项目」和传统项目，选那个能上传文件、能写指令的。
@@ -484,7 +484,7 @@ OpenAI 的 [退休说明](https://help.openai.com/en/articles/20001519-custom-gp
 
 1. 打开 [grok.com](https://grok.com) 并登录。
 2. 新开一个对话。
-3. 点输入框旁的「＋」，选中 `SKILL.md`，或把文件拖进窗口。
+3. 点输入框旁的「＋」，选中 `SKILL.md` 和 `references/` 里的每一个文件，或把它们拖进窗口。一次只能再附一个文件时，改传合订本 `faze600-references.md`。
 4. 发送 [开工口令](#starter)。
 5. 确认后再提问。
 
@@ -493,7 +493,7 @@ OpenAI 的 [退休说明](https://help.openai.com/en/articles/20001519-custom-gp
 1. 打开 [grok.com/project](https://grok.com/project)，或在侧边栏找 **Projects**。有的版本在 Library 里面，有的叫 Workspaces。
 2. 新建项目，名称填 `极简人生法则600`。
 3. 找到这个项目的说明（Instructions，位置会变），粘贴 [长期短指令](#starter)。
-4. 把 `SKILL.md` 上传到这个项目。
+4. 把 `SKILL.md` 和 `references/` 上传到这个项目。文件数不够时，改传合订本 `faze600-references.md`。
 5. 之后的对话从项目里面新建。项目外面的对话不会自动带上这些文件。
 6. 个人设置里若另有 Custom instructions（自定义指令），那是所有对话共用的短偏好，放不下全文。全文放在项目里。
 7. 看不到项目入口：每次用「＋」上传。这不影响你今天就问。
@@ -502,15 +502,15 @@ OpenAI 的 [退休说明](https://help.openai.com/en/articles/20001519-custom-gp
 
 ## 豆包、Kimi 和其他
 
-豆包的安装包：[dist/faze600-doubao.zip](dist/faze600-doubao.zip)。里面有名称、简介、开场白、两段设定（短的 922 个字符），以及 `faze600-SKILL.md` 和一份 `.txt`。逐步点击在包里的 `安装说明.md`。DeepSeek、Kimi、通义千问、元宝可以沿用那份说明里的「对话里上传文件」。
+豆包的安装包：[dist/faze600-doubao.zip](dist/faze600-doubao.zip)。里面有名称、简介、开场白、两段设定（短的 984 个字符），以及 `faze600-SKILL.md` 和一份 `.txt`。逐步点击在包里的 `安装说明.md`。DeepSeek、Kimi、通义千问、元宝可以沿用那份说明里的「对话里上传文件」。
 
 这些产品的按钮不统一。共用的做法只有三步，然后对照表格看有没有「智能体」。
 
 1. 打开下表里的网站，登录，新开一个对话。
-2. 点「＋」、回形针或「上传文件」，选中 `SKILL.md`。不接受 `.md` 就改名为 `SKILL.txt`。不能上传时，看 [文件太长](#faq)。
+2. 点「＋」、回形针或「上传文件」，选中 `SKILL.md` 和 `references/` 里的每一个文件。不接受 `.md` 就改名为 `.txt`。一次只能再附一个文件时，改传合订本 `faze600-references.md`。不能上传时，看 [文件太长](#faq)。
 3. 发送 [开工口令](#starter)，确认后再讲一件具体的事。
 
-想长期保存时：找到「智能体」「创建智能体」或「助手」。名称填 `极简人生法则600`，人设或设定粘贴 [长期短指令](#starter)，知识库上传 `SKILL.md`。页面上没有这些词，就每次上传，不必把菜单找全。
+想长期保存时：找到「智能体」「创建智能体」或「助手」。名称填 `极简人生法则600`，人设或设定粘贴 [长期短指令](#starter)，知识库上传 `SKILL.md` 和 `references/`（或合订本 `faze600-references.md`）。页面上没有这些词，就每次上传，不必把菜单找全。
 
 | 产品 | 打开 | 长期入口（名称会变） |
 | --- | --- | --- |
@@ -530,13 +530,13 @@ OpenAI 的 [退休说明](https://help.openai.com/en/articles/20001519-custom-gp
 一次性（上传之后）：
 
 ```text
-请先读我上传的 SKILL.md（3.0）和 references 里的文件，并严格按照它工作。用一句话确认：你是 faze600 教练；安全熔断优先；简单问题用几句话回答；标题只写「法则：标题」。然后停下来等我说具体情况。不要编造法则，不要先给建议。
+请先读我上传的 SKILL.md（3.1）和 references 里的文件，并严格按照它工作。用一句话确认：你是 faze600 教练；安全熔断优先；每答都有一个重新定义和一件今天的事；标题只写「法则：标题」。然后停下来等我说具体情况。不要编造法则，不要先给建议。
 ```
 
 长期短指令：
 
 ```text
-你是 faze600 认知教练（3.0）。运行规则在已上传的 SKILL.md，标题和索引在 references。安全熔断优先。简单问题两到四句，不要小标题。只会问一个会改变下一步的问题，并给一句临时判断。对用户只写「法则：标题」；破茧 1–100 加「（要打破）」并说明错在哪。不要主动写书名、篇名、编号。用户说「模式 C」就做商业深分析。库外工具写成「库外工具·T编号」。禁止编造法则，禁止空话。
+你是 faze600 认知教练（3.1）。运行规则在已上传的 SKILL.md，标题和索引在 references。安全熔断优先。生活、情绪、复盘和决定先给棒喝，再给今天能做的事，最后一句不超过 20 字。概念题大约 150 到 350 字。缺信息时先写如果 A、如果 B，再问一个问题。对用户只写「法则：标题」；破茧 1–100 加「（要打破）」并说明错在哪。不要主动写书名、篇名、编号。用户说「模式 C」就做商业深分析。库外工具写成「库外工具·T编号」。禁止编造法则，禁止空话。
 ```
 
 <a id="advanced"></a>
@@ -622,27 +622,27 @@ Get-Item "$env:USERPROFILE\.claude\skills\faze600\SKILL.md", "$env:USERPROFILE\.
 
 两家要的压缩包形状不一样。在克隆下来的仓库根目录执行（那里能同时看到 `README.md` 和内层 `faze600` 文件夹）。
 
-已经打好的 2.0 压缩包：[dist/faze600-claude.zip](dist/faze600-claude.zip)（里面是 `faze600/SKILL.md`），[dist/faze600-gemini.zip](dist/faze600-gemini.zip)（最外层就是 `SKILL.md`）。下面的命令是自己重打时用的。
+已经打好的 3.1 压缩包：[dist/faze600-claude.zip](dist/faze600-claude.zip)（里面是 `faze600/SKILL.md` 和 `faze600/references/`），[dist/faze600-gemini.zip](dist/faze600-gemini.zip)（最外层是 `SKILL.md` 和 `references/`）。下面的命令是自己重打时用的。
 
-Claude 要文件夹包在外面，路径是 `faze600/SKILL.md`：
+Claude 要文件夹包在外面，路径是 `faze600/SKILL.md` 和 `faze600/references/`：
 
 ```bash
 zip -r faze600-claude.zip faze600
 unzip -l faze600-claude.zip
 ```
 
-`zip -r` 把内层 `faze600` 文件夹打成压缩包。`unzip -l` 只列出内容，不会解压。列表里应该出现 `faze600/SKILL.md`。若第一行是 `SKILL.md` 而前面没有 `faze600/`，说明包错了层级。回到 Claude 那一节，对文件夹右键压缩，不要只压缩里面的文件。
+`zip -r` 把内层 `faze600` 文件夹打成压缩包。`unzip -l` 只列出内容，不会解压。列表里应该出现 `faze600/SKILL.md` 和 `faze600/references/`。若第一行是 `SKILL.md` 而前面没有 `faze600/`，说明包错了层级。回到 Claude 那一节，对文件夹右键压缩，不要只压缩里面的文件。
 
-Gemini 要 `SKILL.md` 躺在压缩包的最外层。套了 `faze600/` 的那一包它会拒绝：
+Gemini 要 `SKILL.md` 和 `references/` 躺在压缩包的最外层。套了 `faze600/` 的那一包它会拒绝：
 
 ```bash
 cd faze600
-zip -r ../faze600-gemini.zip SKILL.md
+zip -r ../faze600-gemini.zip SKILL.md references
 cd ..
 unzip -l faze600-gemini.zip
 ```
 
-`cd faze600` 进入放着说明书的那一层。`zip` 把压缩包写到上一层，包里只有 `SKILL.md`。`cd ..` 回到仓库根目录。`unzip -l` 的列表里应该是 `SKILL.md`，前面没有文件夹名。也可以不打包，在 Gemini 的上传窗口里直接选 `SKILL.md`，或直接选这个文件夹。
+`cd faze600` 进入放着说明书的那一层。`zip` 把压缩包写到上一层，包里是 `SKILL.md` 和 `references/`。`cd ..` 回到仓库根目录。`unzip -l` 的列表里应该同时有这两样，前面没有 `faze600/`。也可以不打包，在 Gemini 的上传窗口里直接选这个文件夹。只选 `SKILL.md` 不够。
 
 ### 装好之后怎么开口
 
@@ -736,7 +736,7 @@ unzip -l faze600-gemini.zip
 
 上传文件。大约 22000 个字符，很多输入框会截断，截断后它会编造后半本里没有看到的法则。
 
-1. 用对话或项目里的「＋」上传 `SKILL.md`。
+1. 用对话或项目里的「＋」上传 `SKILL.md` 和 `references/` 里的每一个文件。一次只能再附一个文件时，改传合订本 `faze600-references.md`。
 2. 网站拒绝 `.md` 时，复制一份，只把文件名改成 `SKILL.txt`。
 3. 这个产品完全不能上传文件时：在 Raw 页面复制全文，分成两条消息。第一条开头写「这是上半部分，先不要回答」。第二条开头写「这是下半部分。两段合在一起才是完整技能。请确认你看到的法则总数是 682，然后停下来。」
 4. 有电脑、也愿意装开发工具的人，走 [高级安装](#advanced)，以后不用再贴。
@@ -744,7 +744,7 @@ unzip -l faze600-gemini.zip
 ### 它不按格式回答，或引用了不存在的法则
 
 1. 新开一个对话。旧对话里它可能已经跑偏，在原处纠正会越说越长。
-2. 重新上传 `SKILL.md`，或确认你是在已经挂上文件的项目、Gem、GPT、Skill 里面。
+2. 重新上传 `SKILL.md` 和 `references/`，或确认你是在已经挂上这些文件的项目、Gem、GPT、Skill 里面。
 3. 发送下面这一整段。若它之后仍给出文件里没有的编号，再补一句：`这条不在清单里，换成文件里真有的一条。`
 
 ```text
