@@ -20,9 +20,11 @@ The rule titles come from Richard Templar's books. All rights in the original wo
 
 <a id="whats-new"></a>
 
-## What's new in 2.0
+## What's new in 3.0
 
-The skill version is **2.0.2**. The first published file is now called v1.0. The 682 rule titles are unchanged. From 2.0.2, a citation you see is only “法则：” plus the title. The patch is [docs/v2.0-patch.md](docs/v2.0-patch.md). The history is [docs/CHANGELOG.md](docs/CHANGELOG.md).
+The skill version is **3.0**. The first published file is now called v1.0. The 682 rule titles are unchanged. A citation is still “法则：” plus the title, with （要打破） on trap rules.
+
+3.0 separates the runtime rules from the library. The coach opens one file under `faze600/references/` when the situation needs it. A simple question gets a few sentences. A missing fact produces one question that would change the next step. A heavier recommendation ends with a card you can paste back later. History: [docs/CHANGELOG.md](docs/CHANGELOG.md).
 
 - **A voice layer.** Modes A and C use five moves: a blunt opening image, the hidden payoff of staying stuck, a reframe into something you can do, permission in the form "you don't have to…", and a short closing line. The bluntness lands on the belief, not on the person, and it names no diagnosis. In a safety or grief situation that voice turns off.
 - **A safety stop sits above every rule.** If someone talks about self-harm, suicide, or not wanting to live, the coach stops the diagnosis and cites no rules. It asks whether they are safe now, and gives the hotlines above.
@@ -82,7 +84,7 @@ Step-by-step clicks for ChatGPT, Gemini, Claude, and Grok are below. For other C
 Copy the whole block below. Send it in the same message as the file. If the file is already attached, send the block on its own.
 
 ```text
-请先读我上传的 SKILL.md（2.0），并严格按照它工作。用一句话确认：你是 faze600 教练，依据是 682 条法则和 16 组矛盾矩阵；安全熔断优先于一切法则。然后停下来等我说具体情况。不要编造法则，不要先给建议。金额、合同、人员去留用模式 C。
+请先读我上传的 SKILL.md（3.0）和 references 里的文件，并严格按照它工作。用一句话确认：你是 faze600 教练；安全熔断优先；简单问题用几句话回答；标题只写「法则：标题」。然后停下来等我说具体情况。不要编造法则，不要先给建议。
 ```
 
 That Chinese block is the starter, because the skill itself is written in Chinese. After the model confirms in one sentence, pick one of the three prompts below and replace the details with yours.
@@ -139,7 +141,7 @@ You can send either language. If you send the English one, still keep the starte
 - [Which app, which method](#compat)
 - [What this is](#what)
 - [Three things it helps with](#uses)
-- [What's new in 2.0](#whats-new)
+- [What's new in 3.0](#whats-new)
 - [Three modes](#modes)
 - [How to read the answer](#output)
 - [What an answer looks like (short examples)](#examples)
@@ -397,7 +399,7 @@ The rating waits for your answers. The sample stops here, because the rating dep
 
 ## Getting the file, once more
 
-You only need `SKILL.md`.
+You need the inner `faze600` folder: `SKILL.md` plus `references/` beside it. The instructions are about 7 KB. The titles live in the six book files.
 
 1. From this page, open [faze600/SKILL.md](faze600/SKILL.md), or open <https://github.com/thundershi10/faze600/blob/main/faze600/SKILL.md>.
 2. Click **Raw** (plain text; it may say Download, or it may be inside "⋯").
@@ -546,7 +548,7 @@ The project page is [grok.com/project](https://grok.com/project). Public xAI pag
 
 ## Doubao, Kimi, and others
 
-Doubao kit: [dist/faze600-doubao.zip](dist/faze600-doubao.zip). It has the name, intro, opening line, a short persona (896 characters) and a longer optional one, plus `faze600-SKILL.md` and a `.txt` copy. The steps are in `安装说明.md` inside the zip. DeepSeek, Kimi, Tongyi Qianwen, and Yuanbao can reuse the "upload the file in a chat" path from that note.
+Doubao kit: [dist/faze600-doubao.zip](dist/faze600-doubao.zip). It has the name, intro, opening line, a short persona (922 characters) and a longer optional one, plus `faze600-SKILL.md` and a `.txt` copy. The steps are in `安装说明.md` inside the zip. DeepSeek, Kimi, Tongyi Qianwen, and Yuanbao can reuse the "upload the file in a chat" path from that note.
 
 These products do not share one set of buttons. The shared path is three steps. Then use the table to see whether an agent builder exists.
 
@@ -574,18 +576,18 @@ Copy either block whole. Send the one-off block with the file. Paste the short s
 One-off (after upload):
 
 ```text
-请先读我上传的 SKILL.md（2.0），并严格按照它工作。用一句话确认：你是 faze600 教练，依据是 682 条法则和 16 组矛盾矩阵；安全熔断优先于一切法则。然后停下来等我说具体情况。不要编造法则，不要先给建议。金额、合同、人员去留用模式 C。
+请先读我上传的 SKILL.md（3.0）和 references 里的文件，并严格按照它工作。用一句话确认：你是 faze600 教练；安全熔断优先；简单问题用几句话回答；标题只写「法则：标题」。然后停下来等我说具体情况。不要编造法则，不要先给建议。
 ```
 
-In English, that says: read the uploaded SKILL.md (2.0) and follow it strictly. In one sentence, confirm that you are the faze600 coach, using 682 rules and the 16-tension matrix, and that the safety stop outranks every rule. Then stop and wait for my situation. Do not invent rules, and do not advise yet. Use Mode C for money, contracts, and who stays or goes.
+In English, that says: read the uploaded SKILL.md (3.0) and the references, and follow them. In one sentence, confirm that you are the faze600 coach, that the safety stop comes first, that a simple question gets a few sentences, and that a title is shown as 法则： plus the title. Then wait. Do not invent rules, and do not advise yet.
 
 Short standing instruction:
 
 ```text
-你是 faze600 认知教练（2.0.2）。完整规则在已上传的 SKILL.md，必须遵守：安全熔断优先于一切法则。只引用文件里的法则，对用户只写「法则：标题」；破茧 1–100 写成「法则：标题（要打破）」并说明错在哪。不要主动写出书名、篇名、编号。用户讲具体的事，用模式 A。用户说「拷问我」，用模式 B，先问 3 个关于过去 30 天具体行为的问题，不要先给建议。金额、合同、账期、人员去留用模式 C。库外工具写成「库外工具·T编号」，不得伪装成泰普勒法则。禁止编造法则，禁止空话。
+你是 faze600 认知教练（3.0）。运行规则在已上传的 SKILL.md，标题和索引在 references。安全熔断优先。简单问题两到四句，不要小标题。只会问一个会改变下一步的问题，并给一句临时判断。对用户只写「法则：标题」；破茧 1–100 加「（要打破）」并说明错在哪。不要主动写书名、篇名、编号。用户说「模式 C」就做商业深分析。库外工具写成「库外工具·T编号」。禁止编造法则，禁止空话。
 ```
 
-In English, that says: you are the faze600 coach (2.0.2). The full rules are in the uploaded SKILL.md. The safety stop outranks every rule. Show the user only 法则： plus the title. Trap rules add （要打破） and say what is wrong. Do not volunteer the book, chapter, or number. Use Mode A for a concrete situation, Mode B when asked to interrogate, and Mode C for money, contracts, or who stays or goes. Outside-the-book tools are labeled 「库外工具·T编号」 and are not Templar rules. Do not invent rules.
+In English, that says: you are the faze600 coach (3.0). The runtime rules are in SKILL.md and the titles are in references. The safety stop comes first. A simple question is two to four sentences, with no headings. Ask only one question when the answer would change the next step, and give a provisional line with it. Show 法则： plus the title. Trap rules add （要打破）. If the user says Mode C, do the business analysis. Outside-the-book tools stay labeled 「库外工具·T编号」. Do not invent rules.
 
 <a id="advanced"></a>
 
